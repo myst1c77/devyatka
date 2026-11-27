@@ -1,0 +1,624 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(25px, 4.5vw, 85px);
+  border-bottom: 2px solid var(--ink);
+  padding: clamp(24px, 2.75vw, 46px) 0;
+  align-items: stretch;
+}
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 18px 0;
+}
+.heroCopy h1 {
+  font-size: clamp(3.65rem, 7.05vw, 7.55rem);
+  line-height: 1.015;
+  letter-spacing: -0.058em;
+  margin: 21px 0 19px;
+  font-weight: 700;
+}
+.heroCopy h1 span,
+.red {
+  color: var(--red);
+}
+.heroCopy > p {
+  max-width: 435px;
+  color: #54574e;
+  font-size: clamp(1rem, 1.27vw, 1.2rem);
+  line-height: 1.5;
+}
+.heroActions {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  margin-top: 28px;
+}
+.spotlight {
+  min-height: 350px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: #a83423;
+  aspect-ratio: 1.52;
+}
+.cover,
+.coverShade,
+.cover img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cover {
+  display: block;
+  overflow: hidden;
+  color: #fff9ee;
+}
+.cover img {
+  object-fit: cover;
+  object-position: center 18%;
+}
+.coverShade {
+  background: linear-gradient(
+    180deg,
+    #080c0929 0%,
+    transparent 20%,
+    transparent 52%,
+    #120f09b8 100%
+  );
+}
+.coverTag {
+  position: absolute;
+  left: 18px;
+  top: 17px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 5px 8px;
+}
+.coverTag i {
+  width: 6px;
+  height: 6px;
+  background: var(--red);
+}
+.coverLegend {
+  position: absolute;
+  bottom: 20px;
+  left: 22px;
+  display: grid;
+  gap: 3px;
+}
+.coverLegend small {
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 0.085em;
+}
+.coverLegend small b {
+  opacity: 0.6;
+  margin: 0 2px;
+}
+.coverLegend strong {
+  font: 650 clamp(2.5rem, 4.3vw, 4.85rem)/1 var(--cond);
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+.slides {
+  position: absolute;
+  bottom: 19px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: white;
+}
+.slides span {
+  font: 500 0.78rem var(--body);
+  margin-right: 7px;
+}
+.slides em {
+  font-style: normal;
+  opacity: 0.7;
+}
+.slides button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ffffff90;
+  color: white;
+  display: grid;
+  place-items: center;
+  background: #0002;
+}
+.slides button:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+.archive {
+  padding-top: clamp(27px, 3.2vw, 54px);
+  scroll-margin-top: 12px;
+}
+.rankTop {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 25px;
+}
+.rankTop h1,
+.rankTop h2 {
+  font-size: clamp(2.4rem, 4.2vw, 4.55rem);
+  letter-spacing: -0.055em;
+  font-weight: 650;
+  margin: 10px 0 0;
+}
+.rankTop h2 sup {
+  margin-left: 7px;
+  font: 600 0.8rem var(--body);
+  letter-spacing: -0.015em;
+  color: var(--red);
+  vertical-align: top;
+  position: relative;
+  top: 0.28em;
+}
+.rankTop > p {
+  max-width: 350px;
+  color: var(--muted);
+}
+.method {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  white-space: nowrap;
+  margin-bottom: 4px;
+}
+.method:hover {
+  color: var(--red);
+}
+.filterBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 24px 0 17px;
+}
+.tabs {
+  display: flex;
+  gap: 3px;
+}
+.tabs button {
+  font-size: 0.87rem;
+  border: 1px solid transparent;
+  padding: 7px 13px;
+  line-height: 1.35;
+}
+.tabs button:hover,
+.tabs button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.filterFields {
+  display: flex;
+  gap: 11px;
+}
+.country,
+.localSearch {
+  height: 35px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--rule);
+  padding: 0 10px;
+}
+.country {
+  position: relative;
+}
+.country select,
+.localSearch input {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  min-width: 0;
+  font-size: 0.85rem;
+}
+.country select {
+  padding: 5px 19px 5px 0;
+  max-width: 143px;
+}
+.country > svg:last-child {
+  margin-left: -18px;
+  pointer-events: none;
+}
+.localSearch input {
+  width: 125px;
+}
+.head,
+.row {
+  display: grid;
+  grid-template-columns: 55px minmax(185px, 1.5fr) minmax(100px, 0.8fr) minmax(
+      135px,
+      1fr
+    ) 90px 34px;
+  gap: 12px;
+  align-items: center;
+}
+.head {
+  padding: 9px 12px;
+  background: #eae7dc;
+  border-block: 1px solid var(--rule);
+  font-size: 0.7rem;
+  color: #54584e;
+  text-transform: uppercase;
+  font-weight: 650;
+  letter-spacing: 0.075em;
+}
+.head > span:nth-child(5) {
+  text-align: right;
+  color: var(--red);
+}
+.row {
+  position: relative;
+  min-height: 70px;
+  border-bottom: 1px solid var(--rule);
+  padding: 7px 12px;
+}
+.row:hover,
+.row:focus-within {
+  background: #eeece2;
+}
+.row a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.rank {
+  font: 500 1.2rem var(--cond);
+  color: var(--muted);
+}
+.playerCell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.playerCell > div {
+  width: 40px;
+  height: 46px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.playerCell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.75);
+  transform-origin: center 12%;
+}
+.playerCell a {
+  font: 550 clamp(1.1rem, 1.65vw, 1.55rem)/1.09 var(--cond);
+  letter-spacing: -0.03em;
+}
+.tableCountry,
+.tableClub {
+  font-size: 0.9rem;
+  color: #55594e;
+}
+.row strong {
+  text-align: right;
+  font: 600 2rem/1 var(--cond);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.045em;
+}
+.rowMore {
+  justify-self: end;
+  color: var(--muted);
+  display: grid;
+  align-items: center;
+}
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 12px;
+}
+.pager > span {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px 17px;
+}
+.figureCard > div {
+  position: relative;
+  aspect-ratio: 1/1.07;
+  overflow: hidden;
+  isolation: isolate;
+}
+.figureCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+.figureCard:hover img {
+  transform: scale(1.045);
+}
+.cardCube {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  z-index: 1;
+}
+.figureCard h3 {
+  font-size: clamp(1.3rem, 2.05vw, 2.1rem);
+  margin: 10px 0 4px;
+  letter-spacing: -0.035em;
+}
+.figureCard p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 9px;
+}
+.figureCard p span {
+  font-weight: 650;
+  color: var(--ink);
+}
+.figureCard small {
+  font-weight: 400;
+}
+@media (min-width: 1700px) {
+  .spotlight {
+    aspect-ratio: 1.65;
+  }
+}
+@media (max-width: 980px) {
+  .hero {
+    gap: 22px;
+  }
+  .heroCopy h1 {
+    font-size: 7.1vw;
+  }
+  .spotlight {
+    min-height: 305px;
+  }
+  .head,
+  .row {
+    grid-template-columns: 35px minmax(175px, 1.4fr) minmax(76px, 0.8fr) minmax(
+        110px,
+        1fr
+      ) 58px 18px;
+    gap: 8px;
+  }
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .heroActions {
+    gap: 15px;
+  }
+  .coverLegend {
+    left: 15px;
+    bottom: 50px;
+  }
+  .slides {
+    bottom: 12px;
+  }
+  .filterBar {
+    row-gap: 12px;
+  }
+  .playerCell {
+    gap: 9px;
+  }
+  .tableClub,
+  .tableCountry {
+    font-size: 0.83rem;
+  }
+}
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 20px;
+    gap: 22px;
+  }
+  .heroCopy {
+    padding: 8px 0 0;
+  }
+  .heroCopy h1 {
+    font-size: clamp(3.6rem, 12vw, 6rem);
+    margin: 12px 0;
+  }
+  .heroCopy h1 br {
+    display: none;
+  }
+  .heroCopy h1 br:after {
+    content: " ";
+  }
+  .heroCopy h1 {
+    max-width: 100%;
+  }
+  .heroCopy h1 br {
+    display: block;
+  }
+  .heroCopy > p {
+    font-size: 1rem;
+    max-width: 480px;
+  }
+  .heroActions {
+    margin-top: 16px;
+  }
+  .spotlight {
+    aspect-ratio: 1.75;
+    min-height: 0;
+  }
+  .coverLegend {
+    bottom: 16px;
+  }
+  .slides {
+    bottom: 13px;
+  }
+  .coverLegend strong {
+    font-size: 2.35rem;
+  }
+  .coverLegend small {
+    font-size: 0.65rem;
+  }
+  .rankTop {
+    gap: 10px;
+  }
+  .rankTop h1,
+  .rankTop h2 {
+    font-size: clamp(2rem, 7.6vw, 3.3rem);
+  }
+  .rankTop > p {
+    max-width: 210px;
+    font-size: 0.88rem;
+  }
+  .head,
+  .row {
+    grid-template-columns: 26px minmax(125px, 1fr) 85px 49px 12px;
+    gap: 6px;
+    padding-inline: 5px;
+  }
+  .tableClub,
+  .head span:nth-child(4) {
+    display: none;
+  }
+  .rank {
+    font-size: 1rem;
+  }
+  .playerCell > div {
+    width: 32px;
+    height: 38px;
+  }
+  .row {
+    min-height: 55px;
+  }
+  .row strong {
+    font-size: 1.55rem;
+  }
+  .filterBar {
+    margin: 17px 0 13px;
+  }
+  .filterFields {
+    width: 100%;
+  }
+  .localSearch {
+    flex: 1;
+  }
+  .localSearch input {
+    width: 100%;
+  }
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+  .tabs button {
+    font-size: 0.82rem;
+    padding: 7px 10px;
+  }
+  .method {
+    font-size: 0.75rem;
+  }
+  .rankTop:has(h1) {
+    display: block;
+  }
+  .rankTop:has(h1) > p {
+    max-width: 100%;
+    margin-top: 9px;
+  }
+}
+@media (max-width: 430px) {
+  .head,
+  .row {
+    grid-template-columns: 22px minmax(130px, 1fr) 49px 12px;
+  }
+  .tableCountry,
+  .head span:nth-child(3) {
+    display: none;
+  }
+  .rankTop {
+    align-items: flex-start;
+  }
+  .method {
+    margin-top: 1px;
+    font-size: 0;
+  }
+  .method svg {
+    width: 20px;
+    height: 20px;
+  }
+  .heroCopy h1 {
+    font-size: 13.8vw;
+  }
+  .coverLegend strong {
+    font-size: 1.95rem;
+  }
+  .slides span {
+    display: none;
+  }
+  .coverTag {
+    top: 10px;
+    left: 11px;
+    font-size: 0.61rem;
+  }
+  .figureCard h3 {
+    font-size: 1.3rem;
+  }
+}
+.playerCell img.rowPhoto {
+  transform: none;
+  object-position: 50% 25%;
+}
+.mobileSub,
+.hoverPortrait {
+  display: none;
+}
+@media (hover: hover) and (min-width: 1024px) {
+  .hoverPortrait {
+    display: block;
+    z-index: 4;
+    position: absolute;
+    bottom: 4px;
+    right: 22%;
+    width: 124px;
+    pointer-events: none;
+    box-shadow: 2px 3px 0 #141914;
+    border: 3px solid var(--paper);
+    transform: rotate(-3deg);
+  }
+  .hoverPortrait img {
+    width: 100%;
+    height: 123px;
+    object-fit: cover;
+    object-position: 50% 25%;
+  }
+  .hoverPortrait b {
+    display: block;
+    background: var(--paper);
+    font: 550 0.87rem var(--cond);
+    padding: 3px 5px;
+  }
+}
+@media (max-width: 700px) {
+  .mobileSub {
+    display: block;
+    color: var(--muted);
+    font-size: 0.72rem;
+    margin-top: 1px;
+  }
+}

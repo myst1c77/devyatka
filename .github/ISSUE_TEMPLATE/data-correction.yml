@@ -1,0 +1,25 @@
+name: Поправка к профилю
+description: Голы, период выступлений, фотография или другой факт об игроке
+title: "Поправка · "
+body:
+  - type: input
+    id: player
+    attributes:
+      label: Игрок
+      description: Укажите имя или ссылку на профиль в «Девятке».
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Что нужно исправить?
+      description: Укажите текущее значение, предлагаемую поправку и дату, к которой она относится.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Источник
+      description: Подойдёт протокол, страница клуба, федерации или исторического архива.
+    validations:
+      required: true

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "cristiano-ronaldo",
+    "name": "Криштиану Роналду",
+    "en": "Cristiano Ronaldo",
+    "wiki": "Cristiano Ronaldo"
+  },
+  {
+    "id": "lionel-messi",
+    "name": "Лионель Месси",
+    "en": "Lionel Messi",
+    "wiki": "Lionel Messi"
+  },
+  {
+    "id": "pele",
+    "name": "Пеле",
+    "en": "Pelé",
+    "wiki": "Pelé"
+  },
+  {
+    "id": "romario",
+    "name": "Ромарио",
+    "en": "Romário",
+    "wiki": "Romário"
+  },
+  {
+    "id": "ferenc-puskas",
+    "name": "Ференц Пушкаш",
+    "en": "Ferenc Puskás",
+    "wiki": "Ferenc Puskás"
+  },
+  {
+    "id": "josef-bican",
+    "name": "Йозеф Бицан",
+    "en": "Josef Bican",
+    "wiki": "Josef Bican"
+  },
+  {
+    "id": "robert-lewandowski",
+    "name": "Роберт Левандовский",
+    "en": "Robert Lewandowski",
+    "wiki": "Robert Lewandowski"
+  },
+  {
+    "id": "gerd-muller",
+    "name": "Герд Мюллер",
+    "en": "Gerd Müller",
+    "wiki": "Gerd Müller"
+  },
+  {
+    "id": "eusebio",
+    "name": "Эйсебио",
+    "en": "Eusébio",
+    "wiki": "Eusébio"
+  },
+  {
+    "id": "luis-suarez",
+    "name": "Луис Суарес",
+    "en": "Luis Suárez",
+    "wiki": "Luis Suárez (Uruguayan footballer)"
+  },
+  {
+    "id": "zlatan-ibrahimovic",
+    "name": "Златан Ибрагимович",
+    "en": "Zlatan Ibrahimović",
+    "wiki": "Zlatan Ibrahimović"
+  },
+  {
+    "id": "uwe-seeler",
+    "name": "Уве Зеелер",
+    "en": "Uwe Seeler",
+    "wiki": "Uwe Seeler"
+  },
+  {
+    "id": "alfredo-di-stefano",
+    "name": "Альфредо Ди Стефано",
+    "en": "Alfredo Di Stéfano",
+    "wiki": "Alfredo Di Stéfano"
+  },
+  {
+    "id": "karim-benzema",
+    "name": "Карим Бензема",
+    "en": "Karim Benzema",
+    "wiki": "Karim Benzema"
+  },
+  {
+    "id": "harry-kane",
+    "name": "Гарри Кейн",
+    "en": "Harry Kane",
+    "wiki": "Harry Kane"
+  },
+  {
+    "id": "zico",
+    "name": "Зико",
+    "en": "Zico",
+    "wiki": "Zico (footballer)"
+  },
+  {
+    "id": "hugo-sanchez",
+    "name": "Уго Санчес",
+    "en": "Hugo Sánchez",
+    "wiki": "Hugo Sánchez"
+  },
+  {
+    "id": "sandor-kocsis",
+    "name": "Шандор Кочиш",
+    "en": "Sándor Kocsis",
+    "wiki": "Sándor Kocsis"
+  },
+  {
+    "id": "kylian-mbappe",
+    "name": "Килиан Мбаппе",
+    "en": "Kylian Mbappé",
+    "wiki": "Kylian Mbappé"
+  },
+  {
+    "id": "edinson-cavani",
+    "name": "Эдинсон Кавани",
+    "en": "Edinson Cavani",
+    "wiki": "Edinson Cavani"
+  },
+  {
+    "id": "thierry-henry",
+    "name": "Тьерри Анри",
+    "en": "Thierry Henry",
+    "wiki": "Thierry Henry"
+  },
+  {
+    "id": "ronaldo",
+    "name": "Роналдо",
+    "en": "Ronaldo",
+    "wiki": "Ronaldo (Brazilian footballer)"
+  },
+  {
+    "id": "neymar",
+    "name": "Неймар",
+    "en": "Neymar",
+    "wiki": "Neymar"
+  },
+  {
+    "id": "diego-maradona",
+    "name": "Диего Марадона",
+    "en": "Diego Maradona",
+    "wiki": "Diego Maradona"
+  },
+  {
+    "id": "johan-cruyff",
+    "name": "Йохан Кройф",
+    "en": "Johan Cruyff",
+    "wiki": "Johan Cruyff"
+  },
+  {
+    "id": "marco-van-basten",
+    "name": "Марко ван Бастен",
+    "en": "Marco van Basten",
+    "wiki": "Marco van Basten"
+  },
+  {
+    "id": "gabriel-batistuta",
+    "name": "Габриэль Батистута",
+    "en": "Gabriel Batistuta",
+    "wiki": "Gabriel Batistuta"
+  },
+  {
+    "id": "alan-shearer",
+    "name": "Алан Ширер",
+    "en": "Alan Shearer",
+    "wiki": "Alan Shearer"
+  },
+  {
+    "id": "sergio-aguero",
+    "name": "Серхио Агуэро",
+    "en": "Sergio Agüero",
+    "wiki": "Sergio Agüero"
+  },
+  {
+    "id": "raul",
+    "name": "Рауль",
+    "en": "Raúl",
+    "wiki": "Raúl (footballer)"
+  },
+  {
+    "id": "david-villa",
+    "name": "Давид Вилья",
+    "en": "David Villa",
+    "wiki": "David Villa"
+  },
+  {
+    "id": "samuel-eto-o",
+    "name": "Самюэль Это’о",
+    "en": "Samuel Eto'o",
+    "wiki": "Samuel Eto'o"
+  },
+  {
+    "id": "didier-drogba",
+    "name": "Дидье Дрогба",
+    "en": "Didier Drogba",
+    "wiki": "Didier Drogba"
+  },
+  {
+    "id": "andriy-shevchenko",
+    "name": "Андрей Шевченко",
+    "en": "Andriy Shevchenko",
+    "wiki": "Andriy Shevchenko"
+  },
+  {
+    "id": "ruud-van-nistelrooy",
+    "name": "Руд ван Нистелрой",
+    "en": "Ruud van Nistelrooy",
+    "wiki": "Ruud van Nistelrooy"
+  },
+  {
+    "id": "robin-van-persie",
+    "name": "Робин ван Перси",
+    "en": "Robin van Persie",
+    "wiki": "Robin van Persie"
+  },
+  {
+    "id": "wayne-rooney",
+    "name": "Уэйн Руни",
+    "en": "Wayne Rooney",
+    "wiki": "Wayne Rooney"
+  },
+  {
+    "id": "mohamed-salah",
+    "name": "Мохамед Салах",
+    "en": "Mohamed Salah",
+    "wiki": "Mohamed Salah"
+  },
+  {
+    "id": "erling-haaland",
+    "name": "Эрлинг Холанд",
+    "en": "Erling Haaland",
+    "wiki": "Erling Haaland"
+  },
+  {
+    "id": "antoine-griezmann",
+    "name": "Антуан Гризманн",
+    "en": "Antoine Griezmann",
+    "wiki": "Antoine Griezmann"
+  },
+  {
+    "id": "romelu-lukaku",
+    "name": "Ромелу Лукаку",
+    "en": "Romelu Lukaku",
+    "wiki": "Romelu Lukaku"
+  },
+  {
+    "id": "thomas-muller",
+    "name": "Томас Мюллер",
+    "en": "Thomas Müller",
+    "wiki": "Thomas Müller"
+  },
+  {
+    "id": "miroslav-klose",
+    "name": "Мирослав Клозе",
+    "en": "Miroslav Klose",
+    "wiki": "Miroslav Klose"
+  },
+  {
+    "id": "lukas-podolski",
+    "name": "Лукас Подольски",
+    "en": "Lukas Podolski",
+    "wiki": "Lukas Podolski"
+  },
+  {
+    "id": "roberto-baggio",
+    "name": "Роберто Баджо",
+    "en": "Roberto Baggio",
+    "wiki": "Roberto Baggio"
+  },
+  {
+    "id": "alessandro-del-piero",
+    "name": "Алессандро Дель Пьеро",
+    "en": "Alessandro Del Piero",
+    "wiki": "Alessandro Del Piero"
+  },
+  {
+    "id": "francesco-totti",
+    "name": "Франческо Тотти",
+    "en": "Francesco Totti",
+    "wiki": "Francesco Totti"
+  },
+  {
+    "id": "filippo-inzaghi",
+    "name": "Филиппо Индзаги",
+    "en": "Filippo Inzaghi",
+    "wiki": "Filippo Inzaghi"
+  },
+  {
+    "id": "gianluca-vialli",
+    "name": "Джанлука Виалли",
+    "en": "Gianluca Vialli",
+    "wiki": "Gianluca Vialli"
+  },
+  {
+    "id": "christian-vieri",
+    "name": "Кристиан Вьери",
+    "en": "Christian Vieri",
+    "wiki": "Christian Vieri"
+  },
+  {
+    "id": "luca-toni",
+    "name": "Лука Тони",
+    "en": "Luca Toni",
+    "wiki": "Luca Toni"
+  },
+  {
+    "id": "antonio-di-natale",
+    "name": "Антонио Ди Натале",
+    "en": "Antonio Di Natale",
+    "wiki": "Antonio Di Natale"
+  },
+  {
+    "id": "roberto-mancini",
+    "name": "Роберто Манчини",
+    "en": "Roberto Mancini",
+    "wiki": "Roberto Mancini"
+  },
+  {
+    "id": "paolo-rossi",
+    "name": "Паоло Росси",
+    "en": "Paolo Rossi",
+    "wiki": "Paolo Rossi"
+  },
+  {
+    "id": "rivaldo",
+    "name": "Ривалдо",
+    "en": "Rivaldo",
+    "wiki": "Rivaldo"
+  },
+  {
+    "id": "ronaldinho",
+    "name": "Роналдиньо",
+    "en": "Ronaldinho",
+    "wiki": "Ronaldinho"
+  },
+  {
+    "id": "kaka",
+    "name": "Кака",
+    "en": "Kaká",
+    "wiki": "Kaká"
+  },
+  {
+    "id": "son-heung-min",
+    "name": "Сон Хын Мин",
+    "en": "Son Heung-min",
+    "wiki": "Son Heung-min"
+  },
+  {
+    "id": "gareth-bale",
+    "name": "Гарет Бейл",
+    "en": "Gareth Bale",
+    "wiki": "Gareth Bale"
+  },
+  {
+    "id": "fernando-torres",
+    "name": "Фернандо Торрес",
+    "en": "Fernando Torres",
+    "wiki": "Fernando Torres"
+  },
+  {
+    "id": "fernando-morientes",
+    "name": "Фернандо Морьентес",
+    "en": "Fernando Morientes",
+    "wiki": "Fernando Morientes"
+  },
+  {
+    "id": "david-trezeguet",
+    "name": "Давид Трезеге",
+    "en": "David Trezeguet",
+    "wiki": "David Trezeguet"
+  },
+  {
+    "id": "jean-pierre-papin",
+    "name": "Жан-Пьер Папен",
+    "en": "Jean-Pierre Papin",
+    "wiki": "Jean-Pierre Papin"
+  },
+  {
+    "id": "just-fontaine",
+    "name": "Жюст Фонтен",
+    "en": "Just Fontaine",
+    "wiki": "Just Fontaine"
+  },
+  {
+    "id": "michel-platini",
+    "name": "Мишель Платини",
+    "en": "Michel Platini",
+    "wiki": "Michel Platini"
+  },
+  {
+    "id": "eric-cantona",
+    "name": "Эрик Кантона",
+    "en": "Eric Cantona",
+    "wiki": "Eric Cantona"
+  },
+  {
+    "id": "dennis-bergkamp",
+    "name": "Деннис Бергкамп",
+    "en": "Dennis Bergkamp",
+    "wiki": "Dennis Bergkamp"
+  },
+  {
+    "id": "patrick-kluivert",
+    "name": "Патрик Клюйверт",
+    "en": "Patrick Kluivert",
+    "wiki": "Patrick Kluivert"
+  },
+  {
+    "id": "arjen-robben",
+    "name": "Арьен Роббен",
+    "en": "Arjen Robben",
+    "wiki": "Arjen Robben"
+  },
+  {
+    "id": "rafael-van-der-vaart",
+    "name": "Рафаэл ван дер Варт",
+    "en": "Rafael van der Vaart",
+    "wiki": "Rafael van der Vaart"
+  },
+  {
+    "id": "dirk-kuyt",
+    "name": "Дирк Кёйт",
+    "en": "Dirk Kuyt",
+    "wiki": "Dirk Kuyt"
+  },
+  {
+    "id": "klaas-jan-huntelaar",
+    "name": "Клас-Ян Хюнтелар",
+    "en": "Klaas-Jan Huntelaar",
+    "wiki": "Klaas-Jan Huntelaar"
+  },
+  {
+    "id": "mario-gomez",
+    "name": "Марио Гомес",
+    "en": "Mario Gómez",
+    "wiki": "Mario Gómez"
+  },
+  {
+    "id": "oliver-bierhoff",
+    "name": "Оливер Бирхофф",
+    "en": "Oliver Bierhoff",
+    "wiki": "Oliver Bierhoff"
+  },
+  {
+    "id": "rudi-voller",
+    "name": "Руди Фёллер",
+    "en": "Rudi Völler",
+    "wiki": "Rudi Völler"
+  },
+  {
+    "id": "jurgen-klinsmann",
+    "name": "Юрген Клинсманн",
+    "en": "Jürgen Klinsmann",
+    "wiki": "Jürgen Klinsmann"
+  },
+  {
+    "id": "karl-heinz-rummenigge",
+    "name": "Карл-Хайнц Румменигге",
+    "en": "Karl-Heinz Rummenigge",
+    "wiki": "Karl-Heinz Rummenigge"
+  },
+  {
+    "id": "michael-ballack",
+    "name": "Михаэль Баллак",
+    "en": "Michael Ballack",
+    "wiki": "Michael Ballack"
+  },
+  {
+    "id": "hristo-stoichkov",
+    "name": "Христо Стоичков",
+    "en": "Hristo Stoichkov",
+    "wiki": "Hristo Stoichkov"
+  },
+  {
+    "id": "davor-suker",
+    "name": "Давор Шукер",
+    "en": "Davor Šuker",
+    "wiki": "Davor Šuker"
+  },
+  {
+    "id": "henrik-larsson",
+    "name": "Хенрик Ларссон",
+    "en": "Henrik Larsson",
+    "wiki": "Henrik Larsson"
+  },
+  {
+    "id": "michael-owen",
+    "name": "Майкл Оуэн",
+    "en": "Michael Owen",
+    "wiki": "Michael Owen"
+  },
+  {
+    "id": "gary-lineker",
+    "name": "Гари Линекер",
+    "en": "Gary Lineker",
+    "wiki": "Gary Lineker"
+  },
+  {
+    "id": "ian-rush",
+    "name": "Иан Раш",
+    "en": "Ian Rush",
+    "wiki": "Ian Rush"
+  },
+  {
+    "id": "kenny-dalglish",
+    "name": "Кенни Далглиш",
+    "en": "Kenny Dalglish",
+    "wiki": "Kenny Dalglish"
+  },
+  {
+    "id": "denis-law",
+    "name": "Денис Лоу",
+    "en": "Denis Law",
+    "wiki": "Denis Law"
+  },
+  {
+    "id": "bobby-charlton",
+    "name": "Бобби Чарльтон",
+    "en": "Bobby Charlton",
+    "wiki": "Bobby Charlton"
+  },
+  {
+    "id": "george-best",
+    "name": "Джордж Бест",
+    "en": "George Best",
+    "wiki": "George Best"
+  },
+  {
+    "id": "frank-lampard",
+    "name": "Фрэнк Лэмпард",
+    "en": "Frank Lampard",
+    "wiki": "Frank Lampard"
+  },
+  {
+    "id": "steven-gerrard",
+    "name": "Стивен Джеррард",
+    "en": "Steven Gerrard",
+    "wiki": "Steven Gerrard"
+  },
+  {
+    "id": "paul-scholes",
+    "name": "Пол Скоулз",
+    "en": "Paul Scholes",
+    "wiki": "Paul Scholes"
+  },
+  {
+    "id": "ryan-giggs",
+    "name": "Райан Гиггз",
+    "en": "Ryan Giggs",
+    "wiki": "Ryan Giggs"
+  },
+  {
+    "id": "david-beckham",
+    "name": "Дэвид Бекхэм",
+    "en": "David Beckham",
+    "wiki": "David Beckham"
+  },
+  {
+    "id": "zinedine-zidane",
+    "name": "Зинедин Зидан",
+    "en": "Zinedine Zidane",
+    "wiki": "Zinedine Zidane"
+  },
+  {
+    "id": "luis-figo",
+    "name": "Луиш Фигу",
+    "en": "Luís Figo",
+    "wiki": "Luís Figo"
+  },
+  {
+    "id": "deco",
+    "name": "Деку",
+    "en": "Deco",
+    "wiki": "Deco"
+  },
+  {
+    "id": "andres-iniesta",
+    "name": "Андрес Иньеста",
+    "en": "Andrés Iniesta",
+    "wiki": "Andrés Iniesta"
+  },
+  {
+    "id": "xavi",
+    "name": "Хави",
+    "en": "Xavi",
+    "wiki": "Xavi (footballer, born 1980)"
+  },
+  {
+    "id": "lothar-matthaus",
+    "name": "Лотар Маттеус",
+    "en": "Lothar Matthäus",
+    "wiki": "Lothar Matthäus"
+  },
+  {
+    "id": "franz-beckenbauer",
+    "name": "Франц Беккенбауэр",
+    "en": "Franz Beckenbauer",
+    "wiki": "Franz Beckenbauer"
+  }
+]

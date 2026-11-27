@@ -1,0 +1,4821 @@
+{
+  "cristiano-ronaldo": {
+    "teams": {
+      "Португалия": 146
+    },
+    "clubs": [
+      {
+        "club": "Sporting CP",
+        "goals": 5,
+        "from": "2002–03",
+        "to": "2002–03"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 118,
+        "from": "2003–04",
+        "to": "2008–09"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 450,
+        "from": "2009–10",
+        "to": "2017–18"
+      },
+      {
+        "club": "Juventus",
+        "goals": 101,
+        "from": "2018–19",
+        "to": "2021–22"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 27,
+        "from": "2021–22",
+        "to": "2022–23"
+      },
+      {
+        "club": "Al-Nassr",
+        "goals": 140,
+        "from": "2022–23",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-24",
+    "revision": "1387620804",
+    "extraSources": [
+      {
+        "label": "АФК · протокол 24.11.2026",
+        "url": "https://www.the-afc.com/en/matches/afc-champions-league-elite/20262027/2683635"
+      },
+      {
+        "label": "FPF · 146 голов за Португалию",
+        "url": "https://portugalstore.fpf.pt/en/editorial/top-scorers-of-the-portuguese-national-team-a-story-of-goals-and-legends"
+      },
+      {
+        "label": "«Реал Мадрид» · клубный учёт",
+        "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/cristiano-ronaldo-dos-santos-aveiro/"
+      },
+      {
+        "label": "Журнал голов · 24.11.2026",
+        "url": "https://www.ronaldostats.app/"
+      }
+    ],
+    "methodology": "В этом рейтинге за «Реал Мадрид» учтены 450 голов. В собственном архиве клуб приписывает Роналду ещё один мяч и указывает 451."
+  },
+  "lionel-messi": {
+    "teams": {
+      "Аргентина": 126
+    },
+    "clubs": [
+      {
+        "club": "Barcelona",
+        "goals": 672,
+        "from": "2004–05",
+        "to": "2020–21"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 32,
+        "from": "2021–22",
+        "to": "2022–23"
+      },
+      {
+        "club": "Inter Miami",
+        "goals": 107,
+        "from": "2023",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-21",
+    "revision": "1387711246",
+    "extraSources": [
+      {
+        "label": "AFA · 126 голов за Аргентину",
+        "url": "https://www.afa.com.ar/es/posts/messi-207-partidos-126-goles-y-una-historia-para-siempre-con-la-seleccion"
+      },
+      {
+        "label": "«Интер Майами» · сотый гол",
+        "url": "https://www.intermiamicf.com/news/leo-messi-reaches-100-goals-for-inter-miami-cf"
+      },
+      {
+        "label": "Журнал всех голов · 21.11.2026",
+        "url": "https://didmessiscore.com/"
+      }
+    ]
+  },
+  "pele": {
+    "teams": {
+      "Бразилия": 77
+    },
+    "clubs": [
+      {
+        "club": "Santos",
+        "goals": 643,
+        "from": "1956",
+        "to": "1974"
+      },
+      {
+        "club": "New York Cosmos",
+        "goals": 37,
+        "from": "1975",
+        "to": "1977"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387328868",
+    "extraSources": [
+      {
+        "label": "«Сантос» · официальные матчи",
+        "url": "https://www.santosfc.com.br/rei-pele-1-091-gols-pelo-santos-fc/"
+      }
+    ],
+    "methodology": "В зачёт идут 643 гола в официальных турнирах за «Сантос», 37 за «Космос» и 77 за Бразилию. Поездки с показательными матчами учитывались отдельно."
+  },
+  "romario": {
+    "teams": {
+      "Бразилия": 55
+    },
+    "clubs": [
+      {
+        "club": "Vasco da Gama",
+        "goals": 80,
+        "from": "1985",
+        "to": "1988"
+      },
+      {
+        "club": "PSV",
+        "goals": 128,
+        "from": "1988",
+        "to": "1993"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 39,
+        "from": "1993",
+        "to": "1995"
+      },
+      {
+        "club": "Flamengo",
+        "goals": 187,
+        "from": "1995",
+        "to": "1999"
+      },
+      {
+        "club": "Valencia",
+        "goals": 6,
+        "from": "1996",
+        "to": "1997"
+      },
+      {
+        "club": "Vasco da Gama",
+        "goals": 131,
+        "from": "1999",
+        "to": "2002"
+      },
+      {
+        "club": "Fluminense",
+        "goals": 47,
+        "from": "2002",
+        "to": "2004"
+      },
+      {
+        "club": "Al-Sadd (loan)",
+        "goals": 0,
+        "from": "2003",
+        "to": "2003"
+      },
+      {
+        "club": "Vasco da Gama",
+        "goals": 41,
+        "from": "2005",
+        "to": "2006"
+      },
+      {
+        "club": "Miami FC",
+        "goals": 19,
+        "from": "2006",
+        "to": "2006"
+      },
+      {
+        "club": "Adelaide United",
+        "goals": 1,
+        "from": "2006",
+        "to": "2006"
+      },
+      {
+        "club": "Vasco da Gama",
+        "goals": 15,
+        "from": "2007",
+        "to": "2007"
+      },
+      {
+        "club": "America-RJ",
+        "goals": 0,
+        "from": "2009",
+        "to": "2009"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1382458739",
+    "extraSources": [
+      {
+        "label": "RSSSF · голы по клубам",
+        "url": "https://rsssf.org/players/promariodata.html"
+      },
+      {
+        "label": "CBF · 55 голов за сборную",
+        "url": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-masculina/a/romario-completa-59-anos"
+      }
+    ],
+    "methodology": "Архив RSSSF объединяет периоды во «Фламенго». Для сборной учтены только матчи основной команды Бразилии."
+  },
+  "ferenc-puskas": {
+    "teams": {
+      "Венгрия": 84,
+      "Испания": 0
+    },
+    "clubs": [
+      {
+        "club": "Kispest/Budapesti Honvéd SE",
+        "goals": 428,
+        "from": "1943–44 , 1944",
+        "to": "1956"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 242,
+        "from": "1958–59",
+        "to": "1965–66"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1383036742",
+    "extraSources": [
+      {
+        "label": "ФИФА · 84 гола за Венгрию",
+        "url": "https://inside.fifa.com/organisation/president/news/ferenc-puskas-museum-budapest-gianni-infantino"
+      },
+      {
+        "label": "«Реал Мадрид» · 242 гола в клубе",
+        "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/ferenc-puskas-biro"
+      }
+    ]
+  },
+  "josef-bican": {
+    "teams": {
+      "Австрия": 14,
+      "Чехословакия": 18
+    },
+    "clubs": [],
+    "asOf": "2026-11-28",
+    "revision": "1386580279",
+    "clubTotal": 756,
+    "extraSources": [
+      {
+        "label": "FAČR · архивный подсчёт",
+        "url": "https://www.fotbal.cz/souteze/josef-bican-nastrilel-821-golu-v-oficialnich-zapasech/a13567"
+      }
+    ],
+    "methodology": "Из 821 гола в архиве FAČR вычтены 24 гола за дубль «Рапида» и 9 в играх Чехия — Моравия. Архив объединяет несколько клубов в одних строках, поэтому клубные периоды показаны без распределения этих голов."
+  },
+  "robert-lewandowski": {
+    "teams": {
+      "Польша": 92
+    },
+    "clubs": [
+      {
+        "club": "Delta Warsaw",
+        "goals": 4,
+        "from": "2004–05",
+        "to": "2004–05"
+      },
+      {
+        "club": "Znicz Pruszków",
+        "goals": 38,
+        "from": "2006–07",
+        "to": "2007–08"
+      },
+      {
+        "club": "Lech Poznań",
+        "goals": 41,
+        "from": "2008–09",
+        "to": "2009–10"
+      },
+      {
+        "club": "Borussia Dortmund",
+        "goals": 103,
+        "from": "2010–11",
+        "to": "2013–14"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 344,
+        "from": "2014–15",
+        "to": "2021–22"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 120,
+        "from": "2022–23",
+        "to": "2025–26"
+      },
+      {
+        "club": "Chicago Fire",
+        "goals": 11,
+        "from": "2026",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-22",
+    "revision": "1388057704",
+    "extraSources": [
+      {
+        "label": "«Лех» · 41 гол за клуб",
+        "url": "https://www.lechpoznan.pl/news%2C2%2Cgralem-w-kolejorzu-%7C-robert-lewandowski%2C39281.html"
+      },
+      {
+        "label": "УЕФА · 103 за Дортмунд и 344 за Мюнхен",
+        "url": "https://www.uefa.com/news-media/mediaservices/informationkits/competitions/uefachampionsleague/2023/match/2035662/"
+      },
+      {
+        "label": "«Барселона» · 120 голов",
+        "url": "https://www.fcbarcelona.com/en/news/4509005/robert-lewandowski-says-goodbye-on-120-goals/amp"
+      },
+      {
+        "label": "Польский футбольный союз · 92 гола",
+        "url": "https://www.laczynaspilka.pl/biblioteka/mecze/polska-rumunia-60-02102026"
+      },
+      {
+        "label": "«Чикаго Файр» · плей-офф 22.11.2026",
+        "url": "https://www.chicagofirefc.com/news/match-recap-chicago-fire-fc-falls-2-1-in-game-1-of-round-one-best-of-3-series-against-charlotte-fc"
+      }
+    ],
+    "methodology": "Учтены и низшие дивизионы Польши: 4 гола за первую команду «Дельты» и 38 за первую команду «Знича». 12 голов за дубли «Легии» и «Знича» исключены."
+  },
+  "gerd-muller": {
+    "teams": {
+      "Германия": 68
+    },
+    "clubs": [
+      {
+        "club": "TSV 1861 Nördlingen",
+        "goals": 51,
+        "from": "1962–63",
+        "to": "1963–64"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 566,
+        "from": "1964–65",
+        "to": "1978–79"
+      },
+      {
+        "club": "Fort Lauderdale Strikers",
+        "goals": 40,
+        "from": "1979",
+        "to": "1981"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1383823592",
+    "extraSources": [
+      {
+        "label": "«Бавария» · зал славы",
+        "url": "https://fcbayern.com/de/club/historie/hall-of-fame/gerd-muller"
+      }
+    ]
+  },
+  "eusebio": {
+    "teams": {
+      "Португалия": 41
+    },
+    "clubs": [
+      {
+        "club": "Sporting de Lourenço Marques",
+        "goals": 77,
+        "from": "1957",
+        "to": "1960"
+      },
+      {
+        "club": "Benfica",
+        "goals": 473,
+        "from": "1960–61",
+        "to": "1974–75"
+      },
+      {
+        "club": "Boston Minutemen",
+        "goals": 2,
+        "from": "1975",
+        "to": "1975"
+      },
+      {
+        "club": "Monterrey",
+        "goals": 1,
+        "from": "1975–76",
+        "to": "1975–76"
+      },
+      {
+        "club": "Toronto Metros-Croatia",
+        "goals": 18,
+        "from": "1976",
+        "to": "1976"
+      },
+      {
+        "club": "Beira-Mar",
+        "goals": 3,
+        "from": "1976–77",
+        "to": "1976–77"
+      },
+      {
+        "club": "Las Vegas Quicksilvers",
+        "goals": 2,
+        "from": "1977",
+        "to": "1977"
+      },
+      {
+        "club": "União de Tomar",
+        "goals": 3,
+        "from": "1977–78",
+        "to": "1977–78"
+      },
+      {
+        "club": "New Jersey Americans",
+        "goals": 2,
+        "from": "1978",
+        "to": "1979"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387396856",
+    "methodology": "Учтены матчи первых команд на большом поле. Гол за «Баффало Стэллионс» в лиге индор-футбола исключён."
+  },
+  "luis-suarez": {
+    "teams": {
+      "Уругвай": 69
+    },
+    "clubs": [
+      {
+        "club": "Nacional",
+        "goals": 12,
+        "from": "2005",
+        "to": "2005–06"
+      },
+      {
+        "club": "Groningen",
+        "goals": 15,
+        "from": "2006–07",
+        "to": "2006–07"
+      },
+      {
+        "club": "Ajax",
+        "goals": 111,
+        "from": "2007–08",
+        "to": "2010–11"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 82,
+        "from": "2010–11",
+        "to": "2013–14"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 198,
+        "from": "2014–15",
+        "to": "2019–20"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 34,
+        "from": "2020–21",
+        "to": "2021–22"
+      },
+      {
+        "club": "Nacional",
+        "goals": 8,
+        "from": "2022",
+        "to": "2022"
+      },
+      {
+        "club": "Grêmio",
+        "goals": 29,
+        "from": "2023",
+        "to": "2023"
+      },
+      {
+        "club": "Inter Miami",
+        "goals": 59,
+        "from": "2024",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-21",
+    "revision": "1388275471"
+  },
+  "zlatan-ibrahimovic": {
+    "teams": {
+      "Швеция": 62
+    },
+    "clubs": [
+      {
+        "club": "Malmö FF",
+        "goals": 18,
+        "from": "1999",
+        "to": "2001"
+      },
+      {
+        "club": "Ajax",
+        "goals": 48,
+        "from": "2001–02",
+        "to": "2004–05"
+      },
+      {
+        "club": "Juventus",
+        "goals": 26,
+        "from": "2004–05",
+        "to": "2005–06"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 66,
+        "from": "2006–07",
+        "to": "2008–09"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 22,
+        "from": "2009–10",
+        "to": "2010–11"
+      },
+      {
+        "club": "AC Milan (loan)",
+        "goals": 21,
+        "from": "2010–11",
+        "to": "2010–11"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 35,
+        "from": "2011–12",
+        "to": "2011–12"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 156,
+        "from": "2012–13",
+        "to": "2015–16"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 29,
+        "from": "2016–17",
+        "to": "2017–18"
+      },
+      {
+        "club": "LA Galaxy",
+        "goals": 53,
+        "from": "2018",
+        "to": "2019"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 37,
+        "from": "2019–20",
+        "to": "2022–23"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386715714"
+  },
+  "uwe-seeler": {
+    "teams": {
+      "Германия": 43
+    },
+    "clubs": [
+      {
+        "club": "Hamburger SV",
+        "goals": 507,
+        "from": "1954–55",
+        "to": "1971–72"
+      },
+      {
+        "club": "Cork Celtic",
+        "goals": 2,
+        "from": "1977–78",
+        "to": "1977–78"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381787960",
+    "extraSources": [
+      {
+        "label": "«Гамбург» · рекорды клуба",
+        "url": "https://www.hsv.de/unser-hsv/historie/hsv-rekordspieler"
+      }
+    ]
+  },
+  "alfredo-di-stefano": {
+    "teams": {
+      "Аргентина": 6,
+      "Испания": 23
+    },
+    "clubs": [
+      {
+        "club": "River Plate",
+        "goals": 0,
+        "from": "1945",
+        "to": "1945"
+      },
+      {
+        "club": "Huracán (loan)",
+        "goals": 10,
+        "from": "1946",
+        "to": "1946"
+      },
+      {
+        "club": "River Plate",
+        "goals": 55,
+        "from": "1947",
+        "to": "1949"
+      },
+      {
+        "club": "Millonarios",
+        "goals": 93,
+        "from": "1949",
+        "to": "1952"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 308,
+        "from": "1953–54",
+        "to": "1963–64"
+      },
+      {
+        "club": "Espanyol",
+        "goals": 14,
+        "from": "1964–65",
+        "to": "1965–66"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388270301",
+    "extraSources": [
+      {
+        "label": "«Реал Мадрид» · 308 официальных голов",
+        "url": "https://www.realmadrid.com/en-US/the-club/history/football-legends/alfredo-di-stefano-laulhe"
+      }
+    ]
+  },
+  "karim-benzema": {
+    "teams": {
+      "Франция": 37
+    },
+    "clubs": [
+      {
+        "club": "Lyon",
+        "goals": 66,
+        "from": "2004–05",
+        "to": "2008–09"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 354,
+        "from": "2009–10",
+        "to": "2022–23"
+      },
+      {
+        "club": "Al-Ittihad",
+        "goals": 57,
+        "from": "2023–24",
+        "to": "2025–26"
+      },
+      {
+        "club": "Al-Hilal",
+        "goals": 10,
+        "from": "2025–26",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-08-20",
+    "revision": "1387910086"
+  },
+  "harry-kane": {
+    "teams": {
+      "Англия": 93
+    },
+    "clubs": [
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 280,
+        "from": "2010–11",
+        "to": "2022–23"
+      },
+      {
+        "club": "Leyton Orient (loan)",
+        "goals": 5,
+        "from": "2010–11",
+        "to": "2010–11"
+      },
+      {
+        "club": "Millwall (loan)",
+        "goals": 9,
+        "from": "2011–12",
+        "to": "2011–12"
+      },
+      {
+        "club": "Norwich City (loan)",
+        "goals": 0,
+        "from": "2012–13",
+        "to": "2012–13"
+      },
+      {
+        "club": "Leicester City (loan)",
+        "goals": 2,
+        "from": "2012–13",
+        "to": "2012–13"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 156,
+        "from": "2023–24",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-20",
+    "revision": "1386946931",
+    "extraSources": [
+      {
+        "label": "«Бавария» · 156 голов на 05.11.2026",
+        "url": "https://fcbayern.com/en/news/2026/11/harry-kane-extends-with-fc-bayern-until-2029"
+      },
+      {
+        "label": "ФА Англии · 93-й гол 15.11.2026",
+        "url": "https://www.englandfootball.com/articles/2026/Nov/15/spain-england-uefa-nations-league-records-away-wins-20261511"
+      },
+      {
+        "label": "«Бавария» · 280 голов за «Тоттенхэм»",
+        "url": "https://fcbayern.com/en/teams/first-team/harry-kane"
+      }
+    ]
+  },
+  "zico": {
+    "teams": {
+      "Бразилия": 48
+    },
+    "clubs": [
+      {
+        "club": "Flamengo",
+        "goals": 370,
+        "from": "1971",
+        "to": "1983"
+      },
+      {
+        "club": "Udinese",
+        "goals": 30,
+        "from": "1983–84",
+        "to": "1984–85"
+      },
+      {
+        "club": "Flamengo",
+        "goals": 23,
+        "from": "1985",
+        "to": "1989"
+      },
+      {
+        "club": "Sumitomo Metals",
+        "goals": 22,
+        "from": "1991–92",
+        "to": "1991–92"
+      },
+      {
+        "club": "Kashima Antlers",
+        "goals": 24,
+        "from": "1992",
+        "to": "1994"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386432734"
+  },
+  "hugo-sanchez": {
+    "teams": {
+      "Мексика": 27
+    },
+    "clubs": [
+      {
+        "club": "Pumas UNAM",
+        "goals": 102,
+        "from": "1976–77",
+        "to": "1980–81"
+      },
+      {
+        "club": "San Diego Sockers (loan)",
+        "goals": 26,
+        "from": "1979",
+        "to": "1980"
+      },
+      {
+        "club": "Atlético Madrid (loan)",
+        "goals": 9,
+        "from": "1981–82",
+        "to": "1981–82"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 70,
+        "from": "1982–83",
+        "to": "1984–85"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 208,
+        "from": "1985–86",
+        "to": "1991–92"
+      },
+      {
+        "club": "América",
+        "goals": 18,
+        "from": "1992–93",
+        "to": "1992–93"
+      },
+      {
+        "club": "Rayo Vallecano",
+        "goals": 17,
+        "from": "1993–94",
+        "to": "1993–94"
+      },
+      {
+        "club": "Atlante",
+        "goals": 13,
+        "from": "1994–95",
+        "to": "1994–95"
+      },
+      {
+        "club": "Linz",
+        "goals": 6,
+        "from": "1995–96",
+        "to": "1995–96"
+      },
+      {
+        "club": "Dallas Burn",
+        "goals": 8,
+        "from": "1996",
+        "to": "1996"
+      },
+      {
+        "club": "Atlético Celaya",
+        "goals": 2,
+        "from": "1996–97",
+        "to": "1996–97"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388084967",
+    "extraSources": [
+      {
+        "label": "RSSSF · сборная Мексики",
+        "url": "https://www.rsssf.org/miscellaneous/hsanchez-intlg.html"
+      }
+    ],
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "sandor-kocsis": {
+    "teams": {
+      "Венгрия": 75
+    },
+    "clubs": [
+      {
+        "club": "Ferencváros",
+        "goals": 77,
+        "from": "1946",
+        "to": "1950"
+      },
+      {
+        "club": "Budapest Honvéd",
+        "goals": 236,
+        "from": "1950",
+        "to": "1957"
+      },
+      {
+        "club": "Young Fellows Zürich",
+        "goals": 7,
+        "from": "1957",
+        "to": "1958"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 85,
+        "from": "1958",
+        "to": "1966"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1382002373",
+    "extraSources": [
+      {
+        "label": "RSSSF · Владимир Колос",
+        "url": "https://rsssf.org/players/pkocsisdata.html"
+      }
+    ]
+  },
+  "kylian-mbappe": {
+    "teams": {
+      "Франция": 67
+    },
+    "clubs": [
+      {
+        "club": "Monaco",
+        "goals": 27,
+        "from": "2015–16",
+        "to": "2017–18"
+      },
+      {
+        "club": "Paris Saint-Germain (loan)",
+        "goals": 21,
+        "from": "2017–18",
+        "to": "2017–18"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 235,
+        "from": "2018–19",
+        "to": "2023–24"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 105,
+        "from": "2024–25",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-24",
+    "revision": "1388284715",
+    "extraSources": [
+      {
+        "label": "«Монако» · 27 голов",
+        "url": "https://www.asmonaco.com/fr/news/kylian-mbappe-fete-ses-cinq-ans-en-pro"
+      },
+      {
+        "label": "Лига 1 · 256 голов за ПСЖ",
+        "url": "https://ligue1.com/en/articles/l1_article_4383-mbappe-giuly-weah-monaco-and-psg-a-shared-history"
+      },
+      {
+        "label": "«Реал Мадрид» · сотый гол 25.10.2026",
+        "url": "https://www.realmadrid.com/en-US/news/football/first-team/latest-news/mbappe-alcanza-los-100-goles-con-el-real-madrid-25-10-2026"
+      },
+      {
+        "label": "Opta · журнал матчей",
+        "url": "https://theanalyst.com/players/1634/kylian-mbappe/stats"
+      },
+      {
+        "label": "УЕФА · голы за сборную Франции",
+        "url": "https://fr.uefa.com/news-media/news/026d-135214adc077-5e81f8050b44-1000--mbappe-story/"
+      }
+    ],
+    "methodology": "За ПСЖ учтены оба периода — аренда и постоянный контракт. Четыре гола во второй команде «Монако» исключены."
+  },
+  "edinson-cavani": {
+    "teams": {
+      "Уругвай": 58
+    },
+    "clubs": [
+      {
+        "club": "Danubio",
+        "goals": 5,
+        "from": "2005–06",
+        "to": "2006–07"
+      },
+      {
+        "club": "Palermo",
+        "goals": 37,
+        "from": "2006–07",
+        "to": "2009–10"
+      },
+      {
+        "club": "Napoli",
+        "goals": 104,
+        "from": "2010–11",
+        "to": "2012–13"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 200,
+        "from": "2013–14",
+        "to": "2019–20"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 19,
+        "from": "2020–21",
+        "to": "2021–22"
+      },
+      {
+        "club": "Valencia",
+        "goals": 7,
+        "from": "2022–23",
+        "to": "2022–23"
+      },
+      {
+        "club": "Boca Juniors",
+        "goals": 28,
+        "from": "2023",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-02-20",
+    "revision": "1386700076"
+  },
+  "thierry-henry": {
+    "teams": {
+      "Франция": 51
+    },
+    "clubs": [
+      {
+        "club": "Monaco",
+        "goals": 28,
+        "from": "1994–95",
+        "to": "1998–99"
+      },
+      {
+        "club": "Juventus",
+        "goals": 3,
+        "from": "1998–99",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Arsenal",
+        "goals": 226,
+        "from": "1999–2000",
+        "to": "2006–07"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 49,
+        "from": "2007–08",
+        "to": "2009–10"
+      },
+      {
+        "club": "New York Red Bulls",
+        "goals": 52,
+        "from": "2010",
+        "to": "2014"
+      },
+      {
+        "club": "Arsenal (loan)",
+        "goals": 2,
+        "from": "2011–12",
+        "to": "2011–12"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386971466",
+    "extraSources": [
+      {
+        "label": "УЕФА · 411 голов",
+        "url": "https://www.uefa.com/news-media/news/02a8-2172f77deb2a-ba6ea93703e3-1000--thierry-henry-receives-uefa-president-s-award/"
+      },
+      {
+        "label": "Федерация футбола Франции",
+        "url": "https://www.fff.fr/equipe-nationale/joueur/9809-henry-thierry/fiche.html"
+      }
+    ]
+  },
+  "ronaldo": {
+    "teams": {
+      "Бразилия": 62
+    },
+    "clubs": [
+      {
+        "club": "Cruzeiro",
+        "goals": 44,
+        "from": "1993",
+        "to": "1994"
+      },
+      {
+        "club": "PSV",
+        "goals": 54,
+        "from": "1994–95",
+        "to": "1995–96"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 47,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 59,
+        "from": "1997–98",
+        "to": "2001–02"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 104,
+        "from": "2002–03",
+        "to": "2006–07"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 9,
+        "from": "2006–07",
+        "to": "2007–08"
+      },
+      {
+        "club": "Corinthians",
+        "goals": 35,
+        "from": "2009",
+        "to": "2011"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1383866847"
+  },
+  "neymar": {
+    "teams": {
+      "Бразилия": 80
+    },
+    "clubs": [
+      {
+        "club": "Santos",
+        "goals": 136,
+        "from": "2009",
+        "to": "2013"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 105,
+        "from": "2013–14",
+        "to": "2016–17"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 118,
+        "from": "2017–18",
+        "to": "2022–23"
+      },
+      {
+        "club": "Al-Hilal",
+        "goals": 1,
+        "from": "2023–24",
+        "to": "2024–25"
+      },
+      {
+        "club": "Santos",
+        "goals": 21,
+        "from": "2025",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-23",
+    "revision": "1388350525"
+  },
+  "diego-maradona": {
+    "teams": {
+      "Аргентина": 34
+    },
+    "clubs": [
+      {
+        "club": "Argentinos Juniors",
+        "goals": 116,
+        "from": "1976",
+        "to": "1980"
+      },
+      {
+        "club": "Boca Juniors",
+        "goals": 28,
+        "from": "1981",
+        "to": "1981"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 38,
+        "from": "1982–83",
+        "to": "1983–84"
+      },
+      {
+        "club": "Napoli",
+        "goals": 115,
+        "from": "1984–85",
+        "to": "1990–91"
+      },
+      {
+        "club": "Sevilla",
+        "goals": 7,
+        "from": "1992–93",
+        "to": "1992–93"
+      },
+      {
+        "club": "Newell's Old Boys",
+        "goals": 0,
+        "from": "1993–94",
+        "to": "1993–94"
+      },
+      {
+        "club": "Boca Juniors",
+        "goals": 7,
+        "from": "1995–96",
+        "to": "1997–98"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388252469"
+  },
+  "johan-cruyff": {
+    "teams": {
+      "Нидерланды": 33
+    },
+    "clubs": [
+      {
+        "club": "Ajax",
+        "goals": 254,
+        "from": "1964–65",
+        "to": "1973–74"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 60,
+        "from": "1973–74",
+        "to": "1977–78"
+      },
+      {
+        "club": "Los Angeles Aztecs",
+        "goals": 15,
+        "from": "1979",
+        "to": "1979"
+      },
+      {
+        "club": "Washington Diplomats",
+        "goals": 10,
+        "from": "1980",
+        "to": "1980"
+      },
+      {
+        "club": "Levante",
+        "goals": 2,
+        "from": "1980–81",
+        "to": "1980–81"
+      },
+      {
+        "club": "Washington Diplomats",
+        "goals": 2,
+        "from": "1981",
+        "to": "1981"
+      },
+      {
+        "club": "Ajax",
+        "goals": 17,
+        "from": "1981–82",
+        "to": "1982–83"
+      },
+      {
+        "club": "Feyenoord",
+        "goals": 13,
+        "from": "1983–84",
+        "to": "1983–84"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1384321201",
+    "extraSources": [
+      {
+        "label": "«Барселона» · 60 официальных голов",
+        "url": "https://players.fcbarcelona.com/en/player/213-cruyff-hendrick-johannes-johan-cruyff"
+      },
+      {
+        "label": "«Аякс» · 271 гол за первую команду",
+        "url": "https://www.ajax.nl/artikelen/geels-75-jaar-superspits-met-magisch-moyenne/"
+      },
+      {
+        "label": "Архив «Аякса» · по сезонам",
+        "url": "https://www.afc-ajax.info/en/player/johan-cruijff/statistics"
+      }
+    ],
+    "methodology": "В архиве «Барселоны» отдельно указаны 60 голов в официальных играх и 26 в неофициальных. В рейтинг вошли первые 60."
+  },
+  "marco-van-basten": {
+    "teams": {
+      "Нидерланды": 24
+    },
+    "clubs": [
+      {
+        "club": "Ajax",
+        "goals": 153,
+        "from": "1981–82",
+        "to": "1986–87"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 125,
+        "from": "1987–88",
+        "to": "1994–95"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386958207",
+    "extraSources": [
+      {
+        "label": "«Аякс» · 153 гола",
+        "url": "https://www.ajax.nl/artikelen/geels-75-jaar-superspits-met-magisch-moyenne/"
+      },
+      {
+        "label": "«Милан» · 125 голов",
+        "url": "https://www.acmilan.com/en/news/videos/hotlist/2024-11-14/goal-collection-marco-van-basten"
+      }
+    ]
+  },
+  "gabriel-batistuta": {
+    "teams": {
+      "Аргентина": 56
+    },
+    "clubs": [
+      {
+        "club": "Newell's Old Boys",
+        "goals": 8,
+        "from": "1988–89",
+        "to": "1988–89"
+      },
+      {
+        "club": "River Plate",
+        "goals": 4,
+        "from": "1989–90",
+        "to": "1989–90"
+      },
+      {
+        "club": "Boca Juniors",
+        "goals": 19,
+        "from": "1990–91",
+        "to": "1990–91"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 205,
+        "from": "1991–92",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Roma",
+        "goals": 33,
+        "from": "2000–01",
+        "to": "2002–03"
+      },
+      {
+        "club": "Inter Milan (loan)",
+        "goals": 2,
+        "from": "2002–03",
+        "to": "2002–03"
+      },
+      {
+        "club": "Al-Arabi",
+        "goals": 27,
+        "from": "2003–04",
+        "to": "2004–05"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386069944",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "alan-shearer": {
+    "teams": {
+      "Англия": 30
+    },
+    "clubs": [
+      {
+        "club": "Southampton",
+        "goals": 43,
+        "from": "1987–88",
+        "to": "1991–92"
+      },
+      {
+        "club": "Blackburn Rovers",
+        "goals": 130,
+        "from": "1992–93",
+        "to": "1995–96"
+      },
+      {
+        "club": "Newcastle United",
+        "goals": 206,
+        "from": "1996–97",
+        "to": "2005–06"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386948845"
+  },
+  "sergio-aguero": {
+    "teams": {
+      "Аргентина": 41
+    },
+    "clubs": [
+      {
+        "club": "Independiente",
+        "goals": 23,
+        "from": "2002–03",
+        "to": "2005–06"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 101,
+        "from": "2006–07",
+        "to": "2010–11"
+      },
+      {
+        "club": "Manchester City",
+        "goals": 260,
+        "from": "2011–12",
+        "to": "2020–21"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 1,
+        "from": "2021–22",
+        "to": "2021–22"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386961876"
+  },
+  "raul": {
+    "teams": {
+      "Испания": 44
+    },
+    "clubs": [
+      {
+        "club": "Real Madrid",
+        "goals": 323,
+        "from": "1994–95",
+        "to": "2009–10"
+      },
+      {
+        "club": "Schalke 04",
+        "goals": 40,
+        "from": "2010–11",
+        "to": "2011–12"
+      },
+      {
+        "club": "Al Sadd",
+        "goals": 16,
+        "from": "2012–13",
+        "to": "2013–14"
+      },
+      {
+        "club": "New York Cosmos",
+        "goals": 9,
+        "from": "2015",
+        "to": "2015"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387101963"
+  },
+  "david-villa": {
+    "teams": {
+      "Испания": 59
+    },
+    "clubs": [
+      {
+        "club": "Sporting Gijón",
+        "goals": 41,
+        "from": "2000–01",
+        "to": "2002–03"
+      },
+      {
+        "club": "Zaragoza",
+        "goals": 39,
+        "from": "2003–04",
+        "to": "2004–05"
+      },
+      {
+        "club": "Valencia",
+        "goals": 129,
+        "from": "2005–06",
+        "to": "2009–10"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 48,
+        "from": "2010–11",
+        "to": "2012–13"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 15,
+        "from": "2013–14",
+        "to": "2013–14"
+      },
+      {
+        "club": "Melbourne City (loan)",
+        "goals": 2,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "New York City FC",
+        "goals": 80,
+        "from": "2015",
+        "to": "2018"
+      },
+      {
+        "club": "Vissel Kobe",
+        "goals": 13,
+        "from": "2019",
+        "to": "2019"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387868365",
+    "extraSources": [
+      {
+        "label": "MLS · голы за Нью-Йорк",
+        "url": "https://www.mlssoccer.com/news/david-villa-will-not-return-new-york-city-fc-2019"
+      },
+      {
+        "label": "«Валенсия» · 129 голов",
+        "url": "https://www.valenciacf.com/es-david-villa-estoy-muy-orgulloso-de-recibir-el-homenaje-por-parte-del-valencia-cf-y-de-su-aficion-2020-02-27"
+      }
+    ],
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "samuel-eto-o": {
+    "teams": {
+      "Камерун": 56
+    },
+    "clubs": [
+      {
+        "club": "Leganés (loan)",
+        "goals": 4,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 0,
+        "from": "1998–99",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Espanyol (loan)",
+        "goals": 0,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Mallorca",
+        "goals": 70,
+        "from": "1999–2000 (loan)",
+        "to": "2003–04"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 130,
+        "from": "2004–05",
+        "to": "2008–09"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 53,
+        "from": "2009–10",
+        "to": "2011–12"
+      },
+      {
+        "club": "Anzhi Makhachkala",
+        "goals": 36,
+        "from": "2011–12",
+        "to": "2013–14"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 12,
+        "from": "2013–14",
+        "to": "2013–14"
+      },
+      {
+        "club": "Everton",
+        "goals": 4,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Sampdoria",
+        "goals": 2,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Antalyaspor",
+        "goals": 44,
+        "from": "2015–16",
+        "to": "2017–18"
+      },
+      {
+        "club": "Konyaspor",
+        "goals": 6,
+        "from": "2017–18",
+        "to": "2017–18"
+      },
+      {
+        "club": "Qatar SC",
+        "goals": 10,
+        "from": "2018–19",
+        "to": "2018–19"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387945944"
+  },
+  "didier-drogba": {
+    "teams": {
+      "Кот-д’Ивуар": 65
+    },
+    "clubs": [
+      {
+        "club": "Le Mans",
+        "goals": 15,
+        "from": "1998–99",
+        "to": "2001–02"
+      },
+      {
+        "club": "Guingamp",
+        "goals": 24,
+        "from": "2001–02",
+        "to": "2002–03"
+      },
+      {
+        "club": "Marseille",
+        "goals": 32,
+        "from": "2003–04",
+        "to": "2003–04"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 157,
+        "from": "2004–05",
+        "to": "2011–12"
+      },
+      {
+        "club": "Shanghai Shenhua",
+        "goals": 8,
+        "from": "2012",
+        "to": "2012"
+      },
+      {
+        "club": "Galatasaray",
+        "goals": 20,
+        "from": "2012–13",
+        "to": "2013–14"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 7,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Montreal Impact",
+        "goals": 23,
+        "from": "2015",
+        "to": "2016"
+      },
+      {
+        "club": "Phoenix Rising",
+        "goals": 17,
+        "from": "2017",
+        "to": "2018"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386952041"
+  },
+  "andriy-shevchenko": {
+    "teams": {
+      "Украина": 48
+    },
+    "clubs": [
+      {
+        "club": "Dynamo Kyiv",
+        "goals": 94,
+        "from": "1994–95",
+        "to": "1998–99"
+      },
+      {
+        "club": "Milan",
+        "goals": 173,
+        "from": "1999–2000",
+        "to": "2005–06"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 22,
+        "from": "2006–07",
+        "to": "2009–10"
+      },
+      {
+        "club": "Milan (loan)",
+        "goals": 2,
+        "from": "2008–09",
+        "to": "2008–09"
+      },
+      {
+        "club": "Dynamo Kyiv",
+        "goals": 30,
+        "from": "2009–10",
+        "to": "2011–12"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381388179",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "ruud-van-nistelrooy": {
+    "teams": {
+      "Нидерланды": 35
+    },
+    "clubs": [
+      {
+        "club": "Den Bosch",
+        "goals": 20,
+        "from": "1993–94",
+        "to": "1996–97"
+      },
+      {
+        "club": "Heerenveen",
+        "goals": 16,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "PSV",
+        "goals": 77,
+        "from": "1998–99",
+        "to": "2000–01"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 150,
+        "from": "2001–02",
+        "to": "2005–06"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 64,
+        "from": "2006–07",
+        "to": "2009–10"
+      },
+      {
+        "club": "Hamburger SV",
+        "goals": 17,
+        "from": "2009–10",
+        "to": "2010–11"
+      },
+      {
+        "club": "Málaga",
+        "goals": 5,
+        "from": "2011–12",
+        "to": "2011–12"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387619086"
+  },
+  "robin-van-persie": {
+    "teams": {
+      "Нидерланды": 50
+    },
+    "clubs": [
+      {
+        "club": "Feyenoord",
+        "goals": 21,
+        "from": "2001–02",
+        "to": "2003–04"
+      },
+      {
+        "club": "Arsenal",
+        "goals": 132,
+        "from": "2004–05",
+        "to": "2011–12"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 58,
+        "from": "2012–13",
+        "to": "2014–15"
+      },
+      {
+        "club": "Fenerbahçe",
+        "goals": 36,
+        "from": "2015–16",
+        "to": "2017–18"
+      },
+      {
+        "club": "Feyenoord",
+        "goals": 25,
+        "from": "2017–18",
+        "to": "2018–19"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386961088"
+  },
+  "wayne-rooney": {
+    "teams": {
+      "Англия": 53
+    },
+    "clubs": [
+      {
+        "club": "Everton",
+        "goals": 17,
+        "from": "2002–03",
+        "to": "2003–04"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 253,
+        "from": "2004–05",
+        "to": "2016–17"
+      },
+      {
+        "club": "Everton",
+        "goals": 11,
+        "from": "2017–18",
+        "to": "2017–18"
+      },
+      {
+        "club": "D.C. United",
+        "goals": 25,
+        "from": "2018",
+        "to": "2019"
+      },
+      {
+        "club": "Derby County",
+        "goals": 7,
+        "from": "2019–20",
+        "to": "2020–21"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388300111"
+  },
+  "mohamed-salah": {
+    "teams": {
+      "Египет": 70
+    },
+    "clubs": [
+      {
+        "club": "Al-Mokawloon",
+        "goals": 12,
+        "from": "2009–10",
+        "to": "2011–12"
+      },
+      {
+        "club": "Basel",
+        "goals": 20,
+        "from": "2012–13",
+        "to": "2013–14"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 2,
+        "from": "2013–14",
+        "to": "2014–15"
+      },
+      {
+        "club": "Fiorentina (loan)",
+        "goals": 9,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Roma (loan)",
+        "goals": 15,
+        "from": "2015–16",
+        "to": "2015–16"
+      },
+      {
+        "club": "Roma",
+        "goals": 19,
+        "from": "2016–17",
+        "to": "2016–17"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 257,
+        "from": "2017–18",
+        "to": "2025–26"
+      },
+      {
+        "club": "Trabzonspor",
+        "goals": 12,
+        "from": "2026–27",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-26",
+    "revision": "1388258805"
+  },
+  "erling-haaland": {
+    "teams": {
+      "Норвегия": 68
+    },
+    "clubs": [
+      {
+        "club": "Bryne",
+        "goals": 0,
+        "from": "2016",
+        "to": "2016"
+      },
+      {
+        "club": "Molde",
+        "goals": 20,
+        "from": "2017",
+        "to": "2018"
+      },
+      {
+        "club": "Red Bull Salzburg",
+        "goals": 29,
+        "from": "2018–19",
+        "to": "2019–20"
+      },
+      {
+        "club": "Borussia Dortmund",
+        "goals": 86,
+        "from": "2019–20",
+        "to": "2021–22"
+      },
+      {
+        "club": "Manchester City",
+        "goals": 176,
+        "from": "2022–23",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-24",
+    "revision": "1388358698"
+  },
+  "antoine-griezmann": {
+    "teams": {
+      "Франция": 44
+    },
+    "clubs": [
+      {
+        "club": "Real Sociedad",
+        "goals": 52,
+        "from": "2009–10",
+        "to": "2013–14"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 133,
+        "from": "2014–15",
+        "to": "2018–19"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 35,
+        "from": "2019–20",
+        "to": "2021–22"
+      },
+      {
+        "club": "Atlético Madrid (loan)",
+        "goals": 8,
+        "from": "2021–22",
+        "to": "2021–22"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 71,
+        "from": "2022–23",
+        "to": "2025–26"
+      },
+      {
+        "club": "Orlando City",
+        "goals": 15,
+        "from": "2026",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-19",
+    "revision": "1386935257"
+  },
+  "romelu-lukaku": {
+    "teams": {
+      "Бельгия": 94
+    },
+    "clubs": [
+      {
+        "club": "Anderlecht",
+        "goals": 41,
+        "from": "2008–09",
+        "to": "2011–12"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 0,
+        "from": "2011–12",
+        "to": "2013–14"
+      },
+      {
+        "club": "West Bromwich Albion (loan)",
+        "goals": 17,
+        "from": "2012–13",
+        "to": "2012–13"
+      },
+      {
+        "club": "Everton (loan)",
+        "goals": 16,
+        "from": "2013–14",
+        "to": "2013–14"
+      },
+      {
+        "club": "Everton",
+        "goals": 71,
+        "from": "2014–15",
+        "to": "2016–17"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 42,
+        "from": "2017–18",
+        "to": "2018–19"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 64,
+        "from": "2019–20",
+        "to": "2020–21"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 15,
+        "from": "2021–22",
+        "to": "2021–22"
+      },
+      {
+        "club": "Inter Milan (loan)",
+        "goals": 14,
+        "from": "2022–23",
+        "to": "2022–23"
+      },
+      {
+        "club": "Roma (loan)",
+        "goals": 21,
+        "from": "2023–24",
+        "to": "2023–24"
+      },
+      {
+        "club": "Napoli",
+        "goals": 15,
+        "from": "2024–25",
+        "to": "2025–26"
+      },
+      {
+        "club": "Fenerbahçe",
+        "goals": 1,
+        "from": "2026–27",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-25",
+    "revision": "1387890175",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "thomas-muller": {
+    "teams": {
+      "Германия": 45
+    },
+    "clubs": [
+      {
+        "club": "Bayern Munich",
+        "goals": 250,
+        "from": "2008–09",
+        "to": "2024–25"
+      },
+      {
+        "club": "Vancouver Whitecaps FC",
+        "goals": 19,
+        "from": "2025",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-22",
+    "revision": "1387394643"
+  },
+  "miroslav-klose": {
+    "teams": {
+      "Германия": 71
+    },
+    "clubs": [
+      {
+        "club": "FC 08 Homburg",
+        "goals": 1,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "1. FC Kaiserslautern",
+        "goals": 52,
+        "from": "1999–2000",
+        "to": "2003–04"
+      },
+      {
+        "club": "Werder Bremen",
+        "goals": 63,
+        "from": "2004–05",
+        "to": "2006–07"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 53,
+        "from": "2007–08",
+        "to": "2010–11"
+      },
+      {
+        "club": "Lazio",
+        "goals": 63,
+        "from": "2011–12",
+        "to": "2015–16"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386959325"
+  },
+  "lukas-podolski": {
+    "teams": {
+      "Германия": 49
+    },
+    "clubs": [
+      {
+        "club": "1. FC Köln",
+        "goals": 51,
+        "from": "2003–04",
+        "to": "2005–06"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 26,
+        "from": "2006–07",
+        "to": "2008–09"
+      },
+      {
+        "club": "1. FC Köln",
+        "goals": 35,
+        "from": "2009–10",
+        "to": "2011–12"
+      },
+      {
+        "club": "Arsenal",
+        "goals": 31,
+        "from": "2012–13",
+        "to": "2014–15"
+      },
+      {
+        "club": "Inter Milan (loan)",
+        "goals": 1,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Galatasaray",
+        "goals": 34,
+        "from": "2015–16",
+        "to": "2016–17"
+      },
+      {
+        "club": "Vissel Kobe",
+        "goals": 17,
+        "from": "2017",
+        "to": "2019"
+      },
+      {
+        "club": "Antalyaspor",
+        "goals": 7,
+        "from": "2019–20",
+        "to": "2020–21"
+      },
+      {
+        "club": "Górnik Zabrze",
+        "goals": 25,
+        "from": "2021–22",
+        "to": "2025–26"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388256537"
+  },
+  "roberto-baggio": {
+    "teams": {
+      "Италия": 27
+    },
+    "clubs": [
+      {
+        "club": "Vicenza",
+        "goals": 16,
+        "from": "1982–83",
+        "to": "1984–85"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 55,
+        "from": "1985–86",
+        "to": "1989–90"
+      },
+      {
+        "club": "Juventus",
+        "goals": 115,
+        "from": "1990–91",
+        "to": "1994–95"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 19,
+        "from": "1995–96",
+        "to": "1996–97"
+      },
+      {
+        "club": "Bologna",
+        "goals": 23,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 17,
+        "from": "1998–99",
+        "to": "1999–00"
+      },
+      {
+        "club": "Brescia",
+        "goals": 46,
+        "from": "2000–01",
+        "to": "2003–04"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387706990"
+  },
+  "alessandro-del-piero": {
+    "teams": {
+      "Италия": 27
+    },
+    "clubs": [
+      {
+        "club": "Padova",
+        "goals": 1,
+        "from": "1991–92",
+        "to": "1992–93"
+      },
+      {
+        "club": "Juventus",
+        "goals": 290,
+        "from": "1993–94",
+        "to": "2011–12"
+      },
+      {
+        "club": "Sydney FC",
+        "goals": 24,
+        "from": "2012–13",
+        "to": "2013–14"
+      },
+      {
+        "club": "Delhi Dynamos",
+        "goals": 1,
+        "from": "2014",
+        "to": "2014"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387985399"
+  },
+  "francesco-totti": {
+    "teams": {
+      "Италия": 9
+    },
+    "clubs": [
+      {
+        "club": "Roma",
+        "goals": 307,
+        "from": "1992–93",
+        "to": "2016–17"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388015489"
+  },
+  "filippo-inzaghi": {
+    "teams": {
+      "Италия": 25
+    },
+    "clubs": [
+      {
+        "club": "Piacenza",
+        "goals": 17,
+        "from": "1991–92",
+        "to": "1994–95"
+      },
+      {
+        "club": "Leffe (loan)",
+        "goals": 13,
+        "from": "1992–93",
+        "to": "1992–93"
+      },
+      {
+        "club": "Verona (loan)",
+        "goals": 14,
+        "from": "1993–94",
+        "to": "1993–94"
+      },
+      {
+        "club": "Parma",
+        "goals": 4,
+        "from": "1995–96",
+        "to": "1995–96"
+      },
+      {
+        "club": "Atalanta",
+        "goals": 25,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Juventus",
+        "goals": 89,
+        "from": "1997–98",
+        "to": "2000–01"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 126,
+        "from": "2001–02",
+        "to": "2011–12"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387615327"
+  },
+  "gianluca-vialli": {
+    "teams": {
+      "Италия": 16
+    },
+    "clubs": [
+      {
+        "club": "Cremonese",
+        "goals": 25,
+        "from": "1980–81",
+        "to": "1983–84"
+      },
+      {
+        "club": "Sampdoria",
+        "goals": 141,
+        "from": "1984–85",
+        "to": "1991–92"
+      },
+      {
+        "club": "Juventus",
+        "goals": 53,
+        "from": "1992–93",
+        "to": "1995–96"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 40,
+        "from": "1996–97",
+        "to": "1998–99"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1383823866"
+  },
+  "christian-vieri": {
+    "teams": {
+      "Италия": 23
+    },
+    "clubs": [
+      {
+        "club": "Torino",
+        "goals": 2,
+        "from": "1991–92",
+        "to": "1992–93"
+      },
+      {
+        "club": "Pisa",
+        "goals": 2,
+        "from": "1992–93",
+        "to": "1992–93"
+      },
+      {
+        "club": "Ravenna",
+        "goals": 12,
+        "from": "1993–94",
+        "to": "1993–94"
+      },
+      {
+        "club": "Venezia",
+        "goals": 11,
+        "from": "1994–95",
+        "to": "1994–95"
+      },
+      {
+        "club": "Atalanta",
+        "goals": 9,
+        "from": "1995–96",
+        "to": "1995–96"
+      },
+      {
+        "club": "Juventus",
+        "goals": 14,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 29,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Lazio",
+        "goals": 14,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 123,
+        "from": "1999–2000",
+        "to": "2004–05"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 2,
+        "from": "2005–06",
+        "to": "2005–06"
+      },
+      {
+        "club": "Monaco",
+        "goals": 5,
+        "from": "2005–06",
+        "to": "2005–06"
+      },
+      {
+        "club": "Atalanta",
+        "goals": 2,
+        "from": "2006–07",
+        "to": "2006–07"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 9,
+        "from": "2007–08",
+        "to": "2007–08"
+      },
+      {
+        "club": "Atalanta",
+        "goals": 2,
+        "from": "2008–09",
+        "to": "2008–09"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388008103"
+  },
+  "luca-toni": {
+    "teams": {
+      "Италия": 16
+    },
+    "clubs": [
+      {
+        "club": "Modena",
+        "goals": 8,
+        "from": "1994–95",
+        "to": "1995–96"
+      },
+      {
+        "club": "Empoli",
+        "goals": 1,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Fiorenzuola",
+        "goals": 4,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Lodigiani",
+        "goals": 16,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Treviso",
+        "goals": 16,
+        "from": "1999–2000",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Vicenza",
+        "goals": 9,
+        "from": "2000–01",
+        "to": "2000–01"
+      },
+      {
+        "club": "Brescia",
+        "goals": 16,
+        "from": "2001–02",
+        "to": "2002–03"
+      },
+      {
+        "club": "Palermo",
+        "goals": 51,
+        "from": "2003–04",
+        "to": "2004–05"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 49,
+        "from": "2005–06",
+        "to": "2006–07"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 58,
+        "from": "2007–08",
+        "to": "2009–10"
+      },
+      {
+        "club": "Roma",
+        "goals": 5,
+        "from": "2009–10",
+        "to": "2009–10"
+      },
+      {
+        "club": "Genoa",
+        "goals": 7,
+        "from": "2010–11",
+        "to": "2010–11"
+      },
+      {
+        "club": "Juventus",
+        "goals": 2,
+        "from": "2010–11",
+        "to": "2011–12"
+      },
+      {
+        "club": "Al Nasr",
+        "goals": 5,
+        "from": "2011–12",
+        "to": "2011–12"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 8,
+        "from": "2012–13",
+        "to": "2012–13"
+      },
+      {
+        "club": "Hellas Verona",
+        "goals": 51,
+        "from": "2013–14",
+        "to": "2015–16"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386957882"
+  },
+  "antonio-di-natale": {
+    "teams": {
+      "Италия": 11
+    },
+    "clubs": [
+      {
+        "club": "Empoli",
+        "goals": 55,
+        "from": "1996–97",
+        "to": "2003–04"
+      },
+      {
+        "club": "Iperzola (loan)",
+        "goals": 6,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Varese (loan)",
+        "goals": 0,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Viareggio (loan)",
+        "goals": 12,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Udinese",
+        "goals": 227,
+        "from": "2004–05",
+        "to": "2015–16"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386949644"
+  },
+  "roberto-mancini": {
+    "teams": {
+      "Италия": 4
+    },
+    "clubs": [
+      {
+        "club": "Bologna",
+        "goals": 9,
+        "from": "1981–82",
+        "to": "1981–82"
+      },
+      {
+        "club": "Sampdoria",
+        "goals": 171,
+        "from": "1982–83",
+        "to": "1996–97"
+      },
+      {
+        "club": "Lazio",
+        "goals": 24,
+        "from": "1997–98",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Leicester City (loan)",
+        "goals": 0,
+        "from": "2000–01",
+        "to": "2000–01"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387341038",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "paolo-rossi": {
+    "teams": {
+      "Италия": 20
+    },
+    "clubs": [
+      {
+        "club": "Juventus",
+        "goals": 0,
+        "from": "1973–74",
+        "to": "1974–75"
+      },
+      {
+        "club": "Como",
+        "goals": 0,
+        "from": "1975–76",
+        "to": "1975–76"
+      },
+      {
+        "club": "Lanerossi Vicenza",
+        "goals": 66,
+        "from": "1976–77",
+        "to": "1978–79"
+      },
+      {
+        "club": "Perugia",
+        "goals": 14,
+        "from": "1979–80",
+        "to": "1980–81"
+      },
+      {
+        "club": "Juventus",
+        "goals": 44,
+        "from": "1981–82",
+        "to": "1984–85"
+      },
+      {
+        "club": "Milan",
+        "goals": 3,
+        "from": "1985–86",
+        "to": "1985–86"
+      },
+      {
+        "club": "Hellas Verona",
+        "goals": 7,
+        "from": "1986–87",
+        "to": "1986–87"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381998108"
+  },
+  "rivaldo": {
+    "teams": {
+      "Бразилия": 35
+    },
+    "clubs": [
+      {
+        "club": "Santa Cruz",
+        "goals": 9,
+        "from": "1991",
+        "to": "1992"
+      },
+      {
+        "club": "Mogi Mirim",
+        "goals": 13,
+        "from": "1992",
+        "to": "1992"
+      },
+      {
+        "club": "Corinthians",
+        "goals": 12,
+        "from": "1993",
+        "to": "1994"
+      },
+      {
+        "club": "Palmeiras",
+        "goals": 67,
+        "from": "1994",
+        "to": "1996"
+      },
+      {
+        "club": "Deportivo La Coruña",
+        "goals": 22,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 130,
+        "from": "1997–98",
+        "to": "2001–02"
+      },
+      {
+        "club": "Milan",
+        "goals": 8,
+        "from": "2002–03",
+        "to": "2003–04"
+      },
+      {
+        "club": "Cruzeiro",
+        "goals": 2,
+        "from": "2004",
+        "to": "2004"
+      },
+      {
+        "club": "Olympiacos",
+        "goals": 43,
+        "from": "2004–05",
+        "to": "2006–07"
+      },
+      {
+        "club": "AEK Athens",
+        "goals": 15,
+        "from": "2007–08",
+        "to": "2008–09"
+      },
+      {
+        "club": "Bunyodkor",
+        "goals": 42,
+        "from": "2008",
+        "to": "2010"
+      },
+      {
+        "club": "São Paulo",
+        "goals": 7,
+        "from": "2011",
+        "to": "2011"
+      },
+      {
+        "club": "Kabuscorp",
+        "goals": 11,
+        "from": "2012",
+        "to": "2012"
+      },
+      {
+        "club": "São Caetano",
+        "goals": 2,
+        "from": "2013",
+        "to": "2013"
+      },
+      {
+        "club": "Mogi Mirim",
+        "goals": 1,
+        "from": "2014",
+        "to": "2015"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387722165"
+  },
+  "ronaldinho": {
+    "teams": {
+      "Бразилия": 33
+    },
+    "clubs": [
+      {
+        "club": "Grêmio",
+        "goals": 58,
+        "from": "1998",
+        "to": "2001"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 25,
+        "from": "2001–02",
+        "to": "2002–03"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 94,
+        "from": "2003–04",
+        "to": "2007–08"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 26,
+        "from": "2008–09",
+        "to": "2010–11"
+      },
+      {
+        "club": "Flamengo",
+        "goals": 28,
+        "from": "2011",
+        "to": "2012"
+      },
+      {
+        "club": "Atlético Mineiro",
+        "goals": 27,
+        "from": "2012",
+        "to": "2014"
+      },
+      {
+        "club": "Querétaro",
+        "goals": 8,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Fluminense",
+        "goals": 0,
+        "from": "2015",
+        "to": "2015"
+      },
+      {
+        "club": "Ravenna",
+        "goals": 0,
+        "from": "2026–27",
+        "to": "2026–27"
+      }
+    ],
+    "asOf": "2026-11-15",
+    "revision": "1386556928"
+  },
+  "kaka": {
+    "teams": {
+      "Бразилия": 29
+    },
+    "clubs": [
+      {
+        "club": "São Paulo",
+        "goals": 47,
+        "from": "2001",
+        "to": "2003"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 95,
+        "from": "2003–04",
+        "to": "2008–09"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 29,
+        "from": "2009–10",
+        "to": "2012–13"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 9,
+        "from": "2013–14",
+        "to": "2013–14"
+      },
+      {
+        "club": "Orlando City SC",
+        "goals": 25,
+        "from": "2015",
+        "to": "2017"
+      },
+      {
+        "club": "São Paulo (loan)",
+        "goals": 3,
+        "from": "2014",
+        "to": "2014"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387905724"
+  },
+  "son-heung-min": {
+    "teams": {
+      "Республика Корея": 59
+    },
+    "clubs": [
+      {
+        "club": "Hamburger SV",
+        "goals": 20,
+        "from": "2010–11",
+        "to": "2012–13"
+      },
+      {
+        "club": "Bayer Leverkusen",
+        "goals": 29,
+        "from": "2013–14",
+        "to": "2015–16"
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 173,
+        "from": "2015–16",
+        "to": "2024–25"
+      },
+      {
+        "club": "Los Angeles FC",
+        "goals": 21,
+        "from": "2025",
+        "to": "2026"
+      }
+    ],
+    "asOf": "2026-11-23",
+    "revision": "1387851693"
+  },
+  "gareth-bale": {
+    "teams": {
+      "Уэльс": 41
+    },
+    "clubs": [
+      {
+        "club": "Southampton",
+        "goals": 5,
+        "from": "2005–06",
+        "to": "2006–07"
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 55,
+        "from": "2007–08",
+        "to": "2012–13"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 106,
+        "from": "2013–14",
+        "to": "2021–22"
+      },
+      {
+        "club": "Tottenham Hotspur (loan)",
+        "goals": 16,
+        "from": "2020–21",
+        "to": "2020–21"
+      },
+      {
+        "club": "Los Angeles",
+        "goals": 3,
+        "from": "2022",
+        "to": "2022"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386953214"
+  },
+  "fernando-torres": {
+    "teams": {
+      "Испания": 38
+    },
+    "clubs": [
+      {
+        "club": "Atlético Madrid",
+        "goals": 91,
+        "from": "2000–01",
+        "to": "2006–07"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 81,
+        "from": "2007–08",
+        "to": "2010–11"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 45,
+        "from": "2010–11",
+        "to": "2014–15"
+      },
+      {
+        "club": "AC Milan (loan)",
+        "goals": 1,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "Atlético Madrid (loan)",
+        "goals": 18,
+        "from": "2014–15",
+        "to": "2015–16"
+      },
+      {
+        "club": "Atlético Madrid",
+        "goals": 20,
+        "from": "2016–17",
+        "to": "2017–18"
+      },
+      {
+        "club": "Sagan Tosu",
+        "goals": 7,
+        "from": "2018",
+        "to": "2019"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388273601"
+  },
+  "fernando-morientes": {
+    "teams": {
+      "Испания": 27
+    },
+    "clubs": [
+      {
+        "club": "Albacete",
+        "goals": 8,
+        "from": "1993–94",
+        "to": "1994–95"
+      },
+      {
+        "club": "Zaragoza",
+        "goals": 34,
+        "from": "1995–96",
+        "to": "1996–97"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 100,
+        "from": "1997–98",
+        "to": "2004–05"
+      },
+      {
+        "club": "Monaco (loan)",
+        "goals": 22,
+        "from": "2003–04",
+        "to": "2003–04"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 12,
+        "from": "2004–05",
+        "to": "2005–06"
+      },
+      {
+        "club": "Valencia",
+        "goals": 34,
+        "from": "2006–07",
+        "to": "2008–09"
+      },
+      {
+        "club": "Marseille",
+        "goals": 1,
+        "from": "2009–10",
+        "to": "2009–10"
+      },
+      {
+        "club": "Santa Ana",
+        "goals": 0,
+        "from": "2014–15",
+        "to": "2014–15"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381998770"
+  },
+  "david-trezeguet": {
+    "teams": {
+      "Франция": 34
+    },
+    "clubs": [
+      {
+        "club": "Platense",
+        "goals": 0,
+        "from": "1993–94",
+        "to": "1994–95"
+      },
+      {
+        "club": "Monaco",
+        "goals": 62,
+        "from": "1995–96",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Juventus",
+        "goals": 171,
+        "from": "2000–01",
+        "to": "2010–11"
+      },
+      {
+        "club": "Hércules",
+        "goals": 12,
+        "from": "2010–11",
+        "to": "2010–11"
+      },
+      {
+        "club": "Baniyas",
+        "goals": 0,
+        "from": "2011–12",
+        "to": "2011–12"
+      },
+      {
+        "club": "River Plate",
+        "goals": 17,
+        "from": "2011–12",
+        "to": "2012–13"
+      },
+      {
+        "club": "Newell's Old Boys",
+        "goals": 9,
+        "from": "2013–14",
+        "to": "2013–14"
+      },
+      {
+        "club": "Pune City",
+        "goals": 2,
+        "from": "2014",
+        "to": "2014"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386951804"
+  },
+  "jean-pierre-papin": {
+    "teams": {
+      "Франция": 30
+    },
+    "clubs": [
+      {
+        "club": "INF Vichy",
+        "goals": 13,
+        "from": "1981–82",
+        "to": "1983–84"
+      },
+      {
+        "club": "Valenciennes",
+        "goals": 17,
+        "from": "1984–85",
+        "to": "1984–85"
+      },
+      {
+        "club": "Club Brugge",
+        "goals": 33,
+        "from": "1985–86",
+        "to": "1985–86"
+      },
+      {
+        "club": "Marseille",
+        "goals": 184,
+        "from": "1986–87",
+        "to": "1991–92"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 31,
+        "from": "1992–93",
+        "to": "1993–94"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 6,
+        "from": "1994–95",
+        "to": "1995–96"
+      },
+      {
+        "club": "Bordeaux",
+        "goals": 30,
+        "from": "1996–97",
+        "to": "1997–98"
+      },
+      {
+        "club": "Guingamp",
+        "goals": 3,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "JS Saint-Pierroise",
+        "goals": 13,
+        "from": "1999–00",
+        "to": "2000–01"
+      },
+      {
+        "club": "US Lège-Cap-Ferret",
+        "goals": 26,
+        "from": "2001–02",
+        "to": "2003–04"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1383435248"
+  },
+  "just-fontaine": {
+    "teams": {
+      "Франция": 30
+    },
+    "clubs": [
+      {
+        "club": "US Marocaine",
+        "goals": 62,
+        "from": "1950–51",
+        "to": "1952–53"
+      },
+      {
+        "club": "Nice",
+        "goals": 51,
+        "from": "1953–54",
+        "to": "1955–56"
+      },
+      {
+        "club": "Reims",
+        "goals": 145,
+        "from": "1956–57",
+        "to": "1961–62"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381397694"
+  },
+  "michel-platini": {
+    "teams": {
+      "Франция": 41
+    },
+    "clubs": [
+      {
+        "club": "Nancy",
+        "goals": 127,
+        "from": "1972–73",
+        "to": "1978–79"
+      },
+      {
+        "club": "Saint-Étienne",
+        "goals": 82,
+        "from": "1979–80",
+        "to": "1981–82"
+      },
+      {
+        "club": "Juventus",
+        "goals": 104,
+        "from": "1982–83",
+        "to": "1986–87"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386433792"
+  },
+  "eric-cantona": {
+    "teams": {
+      "Франция": 20
+    },
+    "clubs": [
+      {
+        "club": "Auxerre",
+        "goals": 29,
+        "from": "1983–84",
+        "to": "1987–88"
+      },
+      {
+        "club": "Martigues (loan)",
+        "goals": 4,
+        "from": "1985–86",
+        "to": "1985–86"
+      },
+      {
+        "club": "Marseille",
+        "goals": 14,
+        "from": "1988–89",
+        "to": "1990–91"
+      },
+      {
+        "club": "Bordeaux (loan)",
+        "goals": 6,
+        "from": "1988–89",
+        "to": "1988–89"
+      },
+      {
+        "club": "Montpellier (loan)",
+        "goals": 14,
+        "from": "1989–90",
+        "to": "1989–90"
+      },
+      {
+        "club": "Nîmes",
+        "goals": 2,
+        "from": "1991–92",
+        "to": "1991–92"
+      },
+      {
+        "club": "Leeds United",
+        "goals": 14,
+        "from": "1991–92",
+        "to": "1992–93"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 82,
+        "from": "1992–93",
+        "to": "1996–97"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387541983"
+  },
+  "dennis-bergkamp": {
+    "teams": {
+      "Нидерланды": 37
+    },
+    "clubs": [
+      {
+        "club": "Ajax",
+        "goals": 122,
+        "from": "1986–87",
+        "to": "1992–93"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 22,
+        "from": "1993–94",
+        "to": "1994–95"
+      },
+      {
+        "club": "Arsenal",
+        "goals": 120,
+        "from": "1995–96",
+        "to": "2005–06"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388168468"
+  },
+  "patrick-kluivert": {
+    "teams": {
+      "Нидерланды": 40
+    },
+    "clubs": [
+      {
+        "club": "Ajax",
+        "goals": 53,
+        "from": "1994–95",
+        "to": "1996–97"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 9,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 122,
+        "from": "1998–99",
+        "to": "2003–04"
+      },
+      {
+        "club": "Newcastle United",
+        "goals": 13,
+        "from": "2004–05",
+        "to": "2004–05"
+      },
+      {
+        "club": "Valencia",
+        "goals": 2,
+        "from": "2005–06",
+        "to": "2005–06"
+      },
+      {
+        "club": "PSV",
+        "goals": 3,
+        "from": "2006–07",
+        "to": "2006–07"
+      },
+      {
+        "club": "Lille",
+        "goals": 4,
+        "from": "2007–08",
+        "to": "2007–08"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386960021"
+  },
+  "arjen-robben": {
+    "teams": {
+      "Нидерланды": 37
+    },
+    "clubs": [
+      {
+        "club": "Groningen",
+        "goals": 12,
+        "from": "2000–01",
+        "to": "2001–02"
+      },
+      {
+        "club": "PSV",
+        "goals": 21,
+        "from": "2002–03",
+        "to": "2003–04"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 19,
+        "from": "2004–05",
+        "to": "2006–07"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 13,
+        "from": "2007–08",
+        "to": "2008–09"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 144,
+        "from": "2009–10",
+        "to": "2018–19"
+      },
+      {
+        "club": "Groningen",
+        "goals": 0,
+        "from": "2020–21",
+        "to": "2020–21"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387449497"
+  },
+  "rafael-van-der-vaart": {
+    "teams": {
+      "Нидерланды": 25
+    },
+    "clubs": [
+      {
+        "club": "Ajax",
+        "goals": 63,
+        "from": "1999–2000",
+        "to": "2004–05"
+      },
+      {
+        "club": "Hamburger SV",
+        "goals": 48,
+        "from": "2005–06",
+        "to": "2007–08"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 12,
+        "from": "2008–09",
+        "to": "2009–10"
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 28,
+        "from": "2010–11",
+        "to": "2012–13"
+      },
+      {
+        "club": "Hamburger SV",
+        "goals": 18,
+        "from": "2012–13",
+        "to": "2014–15"
+      },
+      {
+        "club": "Real Betis",
+        "goals": 0,
+        "from": "2015–16",
+        "to": "2015–16"
+      },
+      {
+        "club": "Midtjylland",
+        "goals": 2,
+        "from": "2016–17",
+        "to": "2017–18"
+      },
+      {
+        "club": "Esbjerg",
+        "goals": 0,
+        "from": "2018–19",
+        "to": "2018–19"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386960627"
+  },
+  "dirk-kuyt": {
+    "teams": {
+      "Нидерланды": 24
+    },
+    "clubs": [
+      {
+        "club": "Quick Boys",
+        "goals": 3,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Utrecht",
+        "goals": 66,
+        "from": "1998–99",
+        "to": "2002–03"
+      },
+      {
+        "club": "Feyenoord",
+        "goals": 83,
+        "from": "2003–04",
+        "to": "2005–06"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 71,
+        "from": "2006–07",
+        "to": "2011–12"
+      },
+      {
+        "club": "Fenerbahçe",
+        "goals": 37,
+        "from": "2012–13",
+        "to": "2014–15"
+      },
+      {
+        "club": "Feyenoord",
+        "goals": 38,
+        "from": "2015–16",
+        "to": "2016–17"
+      },
+      {
+        "club": "Quick Boys",
+        "goals": 0,
+        "from": "2017–18",
+        "to": "2017–18"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1385037415"
+  },
+  "klaas-jan-huntelaar": {
+    "teams": {
+      "Нидерланды": 42
+    },
+    "clubs": [
+      {
+        "club": "PSV",
+        "goals": 0,
+        "from": "2002–03",
+        "to": "2002–03"
+      },
+      {
+        "club": "De Graafschap",
+        "goals": 0,
+        "from": "2002–03",
+        "to": "2002–03"
+      },
+      {
+        "club": "AGOVV",
+        "goals": 27,
+        "from": "2003–04",
+        "to": "2003–04"
+      },
+      {
+        "club": "Heerenveen",
+        "goals": 39,
+        "from": "2004–05",
+        "to": "2005–06"
+      },
+      {
+        "club": "Ajax",
+        "goals": 105,
+        "from": "2005–06",
+        "to": "2008–09"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 8,
+        "from": "2008–09",
+        "to": "2008–09"
+      },
+      {
+        "club": "A.C. Milan",
+        "goals": 7,
+        "from": "2009–10",
+        "to": "2009–10"
+      },
+      {
+        "club": "Schalke 04",
+        "goals": 126,
+        "from": "2010–11",
+        "to": "2016–17"
+      },
+      {
+        "club": "Ajax",
+        "goals": 53,
+        "from": "2017–18",
+        "to": "2020–21"
+      },
+      {
+        "club": "Schalke 04",
+        "goals": 2,
+        "from": "2020–21",
+        "to": "2020–21"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387169398"
+  },
+  "mario-gomez": {
+    "teams": {
+      "Германия": 31
+    },
+    "clubs": [
+      {
+        "club": "VfB Stuttgart",
+        "goals": 87,
+        "from": "2003–04",
+        "to": "2008–09"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 113,
+        "from": "2009–10",
+        "to": "2012–13"
+      },
+      {
+        "club": "Fiorentina",
+        "goals": 14,
+        "from": "2013–14",
+        "to": "2014–15"
+      },
+      {
+        "club": "Beşiktaş (loan)",
+        "goals": 28,
+        "from": "2015–16",
+        "to": "2015–16"
+      },
+      {
+        "club": "VfL Wolfsburg",
+        "goals": 19,
+        "from": "2016–17",
+        "to": "2017–18"
+      },
+      {
+        "club": "VfB Stuttgart",
+        "goals": 23,
+        "from": "2017–18",
+        "to": "2019–20"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388142214"
+  },
+  "oliver-bierhoff": {
+    "teams": {
+      "Германия": 37
+    },
+    "clubs": [
+      {
+        "club": "Bayer Uerdingen",
+        "goals": 10,
+        "from": "1986–87",
+        "to": "1987–88"
+      },
+      {
+        "club": "Hamburger SV",
+        "goals": 7,
+        "from": "1988–89",
+        "to": "1989–90"
+      },
+      {
+        "club": "Borussia Mönchengladbach",
+        "goals": 0,
+        "from": "1989–90",
+        "to": "1989–90"
+      },
+      {
+        "club": "Austria Salzburg",
+        "goals": 26,
+        "from": "1990–91",
+        "to": "1990–91"
+      },
+      {
+        "club": "Ascoli",
+        "goals": 49,
+        "from": "1991–92",
+        "to": "1994–95"
+      },
+      {
+        "club": "Udinese",
+        "goals": 62,
+        "from": "1995–96",
+        "to": "1997–98"
+      },
+      {
+        "club": "AC Milan",
+        "goals": 44,
+        "from": "1998–99",
+        "to": "2000–01"
+      },
+      {
+        "club": "Monaco",
+        "goals": 7,
+        "from": "2001–02",
+        "to": "2001–02"
+      },
+      {
+        "club": "Chievo",
+        "goals": 7,
+        "from": "2002–03",
+        "to": "2002–03"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387408947"
+  },
+  "rudi-voller": {
+    "teams": {
+      "Германия": 47
+    },
+    "clubs": [
+      {
+        "club": "Kickers Offenbach",
+        "goals": 23,
+        "from": "1977–78",
+        "to": "1979–80"
+      },
+      {
+        "club": "1860 Munich",
+        "goals": 49,
+        "from": "1980–81",
+        "to": "1981–82"
+      },
+      {
+        "club": "Werder Bremen",
+        "goals": 119,
+        "from": "1982–83",
+        "to": "1986–87"
+      },
+      {
+        "club": "Roma",
+        "goals": 68,
+        "from": "1987–88",
+        "to": "1991–92"
+      },
+      {
+        "club": "Marseille",
+        "goals": 28,
+        "from": "1992–93",
+        "to": "1993–94"
+      },
+      {
+        "club": "Bayer Leverkusen",
+        "goals": 31,
+        "from": "1994–95",
+        "to": "1995–96"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1381981631"
+  },
+  "jurgen-klinsmann": {
+    "teams": {
+      "Германия": 47
+    },
+    "clubs": [
+      {
+        "club": "Stuttgarter Kickers",
+        "goals": 25,
+        "from": "1981–82",
+        "to": "1983–84"
+      },
+      {
+        "club": "VfB Stuttgart",
+        "goals": 94,
+        "from": "1984–85",
+        "to": "1988–89"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 40,
+        "from": "1989–90",
+        "to": "1991–92"
+      },
+      {
+        "club": "Monaco",
+        "goals": 36,
+        "from": "1992–93",
+        "to": "1993–94"
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 29,
+        "from": "1994–95",
+        "to": "1994–95"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 48,
+        "from": "1995–96",
+        "to": "1996–97"
+      },
+      {
+        "club": "Sampdoria",
+        "goals": 2,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Tottenham Hotspur (loan)",
+        "goals": 9,
+        "from": "1997–98",
+        "to": "1997–98"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1385976018",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "karl-heinz-rummenigge": {
+    "teams": {
+      "Германия": 45
+    },
+    "clubs": [
+      {
+        "club": "Bayern Munich",
+        "goals": 217,
+        "from": "1974–75",
+        "to": "1983–84"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 42,
+        "from": "1984–85",
+        "to": "1986–87"
+      },
+      {
+        "club": "Servette",
+        "goals": 34,
+        "from": "1987–88",
+        "to": "1988–89"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1385284658"
+  },
+  "michael-ballack": {
+    "teams": {
+      "Германия": 42
+    },
+    "clubs": [
+      {
+        "club": "Chemnitzer FC",
+        "goals": 10,
+        "from": "1995–96",
+        "to": "1996–97"
+      },
+      {
+        "club": "1. FC Kaiserslautern",
+        "goals": 4,
+        "from": "1997–98",
+        "to": "1998–99"
+      },
+      {
+        "club": "Bayer Leverkusen",
+        "goals": 37,
+        "from": "1999–2000",
+        "to": "2001–02"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 62,
+        "from": "2002–03",
+        "to": "2005–06"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 26,
+        "from": "2006–07",
+        "to": "2009–10"
+      },
+      {
+        "club": "Bayer Leverkusen",
+        "goals": 5,
+        "from": "2010–11",
+        "to": "2011–12"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386382362"
+  },
+  "hristo-stoichkov": {
+    "teams": {
+      "Болгария": 37
+    },
+    "clubs": [
+      {
+        "club": "Hebros",
+        "goals": 14,
+        "from": "1982–83",
+        "to": "1983–84"
+      },
+      {
+        "club": "CSKA Sofia",
+        "goals": 113,
+        "from": "1984–85",
+        "to": "1989–90"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 108,
+        "from": "1990–91",
+        "to": "1994–95"
+      },
+      {
+        "club": "Parma",
+        "goals": 7,
+        "from": "1995–96",
+        "to": "1995–96"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 9,
+        "from": "1996–97",
+        "to": "1997–98"
+      },
+      {
+        "club": "CSKA Sofia",
+        "goals": 3,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Al-Nassr",
+        "goals": 1,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Kashiwa Reysol",
+        "goals": 13,
+        "from": "1998",
+        "to": "1999"
+      },
+      {
+        "club": "Chicago Fire",
+        "goals": 24,
+        "from": "2000",
+        "to": "2002"
+      },
+      {
+        "club": "D.C. United",
+        "goals": 6,
+        "from": "2003",
+        "to": "2003"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1382512415"
+  },
+  "davor-suker": {
+    "teams": {
+      "Югославия": 1,
+      "Хорватия": 45
+    },
+    "clubs": [
+      {
+        "club": "Osijek",
+        "goals": 40,
+        "from": "1985–86",
+        "to": "1988–89"
+      },
+      {
+        "club": "Dinamo Zagreb",
+        "goals": 39,
+        "from": "1989–90",
+        "to": "1991–92"
+      },
+      {
+        "club": "Sevilla",
+        "goals": 90,
+        "from": "1991–92",
+        "to": "1995–96"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 49,
+        "from": "1996–97",
+        "to": "1998–99"
+      },
+      {
+        "club": "Arsenal",
+        "goals": 11,
+        "from": "1999–2000",
+        "to": "1999–2000"
+      },
+      {
+        "club": "West Ham United",
+        "goals": 3,
+        "from": "2000–01",
+        "to": "2000–01"
+      },
+      {
+        "club": "1860 Munich",
+        "goals": 8,
+        "from": "2001–02",
+        "to": "2002–03"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387042041"
+  },
+  "henrik-larsson": {
+    "teams": {
+      "Швеция": 37
+    },
+    "clubs": [
+      {
+        "club": "Högaborg",
+        "goals": 23,
+        "from": "1989",
+        "to": "1991"
+      },
+      {
+        "club": "Helsingborg",
+        "goals": 51,
+        "from": "1992",
+        "to": "1993"
+      },
+      {
+        "club": "Feyenoord",
+        "goals": 43,
+        "from": "1993–94",
+        "to": "1996–97"
+      },
+      {
+        "club": "Celtic",
+        "goals": 242,
+        "from": "1997–98",
+        "to": "2003–04"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 22,
+        "from": "2004–05",
+        "to": "2005–06"
+      },
+      {
+        "club": "Helsingborg",
+        "goals": 56,
+        "from": "2006",
+        "to": "2009"
+      },
+      {
+        "club": "Manchester United (loan)",
+        "goals": 3,
+        "from": "2006–07",
+        "to": "2006–07"
+      },
+      {
+        "club": "Råå",
+        "goals": 0,
+        "from": "2012",
+        "to": "2012"
+      },
+      {
+        "club": "Högaborg",
+        "goals": 0,
+        "from": "2013",
+        "to": "2013"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386954066"
+  },
+  "michael-owen": {
+    "teams": {
+      "Англия": 40
+    },
+    "clubs": [
+      {
+        "club": "Liverpool",
+        "goals": 158,
+        "from": "1996–97",
+        "to": "2003–04"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 16,
+        "from": "2004–05",
+        "to": "2004–05"
+      },
+      {
+        "club": "Newcastle United",
+        "goals": 30,
+        "from": "2005–06",
+        "to": "2008–09"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 17,
+        "from": "2009–10",
+        "to": "2011–12"
+      },
+      {
+        "club": "Stoke City",
+        "goals": 1,
+        "from": "2012–13",
+        "to": "2012–13"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387925541"
+  },
+  "gary-lineker": {
+    "teams": {
+      "Англия": 48
+    },
+    "clubs": [
+      {
+        "club": "Leicester City",
+        "goals": 103,
+        "from": "1978–79",
+        "to": "1984–85"
+      },
+      {
+        "club": "Everton",
+        "goals": 40,
+        "from": "1985–86",
+        "to": "1985–86"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 52,
+        "from": "1986–87",
+        "to": "1988–89"
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "goals": 80,
+        "from": "1989–90",
+        "to": "1991–92"
+      },
+      {
+        "club": "Nagoya Grampus Eight",
+        "goals": 8,
+        "from": "1993",
+        "to": "1994"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388278651"
+  },
+  "ian-rush": {
+    "teams": {
+      "Уэльс": 28
+    },
+    "clubs": [
+      {
+        "club": "Chester",
+        "goals": 18,
+        "from": "1978–79",
+        "to": "1979–80"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 207,
+        "from": "1980–81",
+        "to": "1986–87"
+      },
+      {
+        "club": "Juventus",
+        "goals": 13,
+        "from": "1987–88",
+        "to": "1987–88"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 139,
+        "from": "1988–89",
+        "to": "1995–96"
+      },
+      {
+        "club": "Leeds United",
+        "goals": 3,
+        "from": "1996–97",
+        "to": "1996–97"
+      },
+      {
+        "club": "Newcastle United",
+        "goals": 2,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Sheffield United",
+        "goals": 0,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Wrexham",
+        "goals": 0,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Sydney Olympic",
+        "goals": 1,
+        "from": "1999–2000",
+        "to": "1999–2000"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386702439"
+  },
+  "kenny-dalglish": {
+    "teams": {
+      "Шотландия": 30
+    },
+    "clubs": [
+      {
+        "club": "Celtic",
+        "goals": 173,
+        "from": "1968–69",
+        "to": "1976–77"
+      },
+      {
+        "club": "Liverpool",
+        "goals": 172,
+        "from": "1977–78",
+        "to": "1989–90"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387189973"
+  },
+  "denis-law": {
+    "teams": {
+      "Шотландия": 30
+    },
+    "clubs": [
+      {
+        "club": "Huddersfield Town",
+        "goals": 19,
+        "from": "1956–57",
+        "to": "1959–60"
+      },
+      {
+        "club": "Manchester City",
+        "goals": 25,
+        "from": "1959–60",
+        "to": "1960–61"
+      },
+      {
+        "club": "Torino",
+        "goals": 10,
+        "from": "1961–62",
+        "to": "1961–62"
+      },
+      {
+        "club": "Manchester United",
+        "goals": 237,
+        "from": "1962–63",
+        "to": "1972–73"
+      },
+      {
+        "club": "Manchester City",
+        "goals": 12,
+        "from": "1973–74",
+        "to": "1973–74"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386699522"
+  },
+  "bobby-charlton": {
+    "teams": {
+      "Англия": 49
+    },
+    "clubs": [
+      {
+        "club": "Manchester United",
+        "goals": 249,
+        "from": "1956–57",
+        "to": "1972–73"
+      },
+      {
+        "club": "Preston North End",
+        "goals": 10,
+        "from": "1974–75",
+        "to": "1974–75"
+      },
+      {
+        "club": "Waterford United",
+        "goals": 1,
+        "from": "1975–76",
+        "to": "1975–76"
+      },
+      {
+        "club": "Newcastle KB United",
+        "goals": 0,
+        "from": "1978",
+        "to": "1978"
+      },
+      {
+        "club": "Perth Azzurri",
+        "goals": 2,
+        "from": "1979",
+        "to": "1979"
+      },
+      {
+        "club": "Blacktown City",
+        "goals": 1,
+        "from": "1980",
+        "to": "1980"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387339611"
+  },
+  "george-best": {
+    "teams": {
+      "Северная Ирландия": 9
+    },
+    "clubs": [
+      {
+        "club": "Manchester United",
+        "goals": 181,
+        "from": "1963–64",
+        "to": "1973–74"
+      },
+      {
+        "club": "Dunstable Town",
+        "goals": 0,
+        "from": "1974–75",
+        "to": "1974–75"
+      },
+      {
+        "club": "Stockport County",
+        "goals": 2,
+        "from": "1975–76",
+        "to": "1975–76"
+      },
+      {
+        "club": "Cork Celtic",
+        "goals": 0,
+        "from": "1975–76",
+        "to": "1975–76"
+      },
+      {
+        "club": "Los Angeles Aztecs",
+        "goals": 15,
+        "from": "1976",
+        "to": "1976"
+      },
+      {
+        "club": "Fulham",
+        "goals": 10,
+        "from": "1976–77",
+        "to": "1977–78"
+      },
+      {
+        "club": "Los Angeles Aztecs",
+        "goals": 14,
+        "from": "1977",
+        "to": "1978"
+      },
+      {
+        "club": "Fort Lauderdale Strikers",
+        "goals": 7,
+        "from": "1978",
+        "to": "1979"
+      },
+      {
+        "club": "Hibernian",
+        "goals": 3,
+        "from": "1979–80",
+        "to": "1980–81"
+      },
+      {
+        "club": "San Jose Earthquakes",
+        "goals": 21,
+        "from": "1980",
+        "to": "1981"
+      },
+      {
+        "club": "AFC Bournemouth",
+        "goals": 0,
+        "from": "1982–83",
+        "to": "1982–83"
+      },
+      {
+        "club": "Brisbane Lions",
+        "goals": 0,
+        "from": "1983",
+        "to": "1983"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387896608",
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "frank-lampard": {
+    "teams": {
+      "Англия": 29
+    },
+    "clubs": [
+      {
+        "club": "West Ham United",
+        "goals": 39,
+        "from": "1995–96",
+        "to": "2000–01"
+      },
+      {
+        "club": "Swansea City (loan)",
+        "goals": 1,
+        "from": "1995–96",
+        "to": "1995–96"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 211,
+        "from": "2001–02",
+        "to": "2013–14"
+      },
+      {
+        "club": "Manchester City",
+        "goals": 8,
+        "from": "2014–15",
+        "to": "2014–15"
+      },
+      {
+        "club": "New York City FC",
+        "goals": 15,
+        "from": "2015",
+        "to": "2016"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386972249"
+  },
+  "steven-gerrard": {
+    "teams": {
+      "Англия": 21
+    },
+    "clubs": [
+      {
+        "club": "Liverpool",
+        "goals": 186,
+        "from": "1998–99",
+        "to": "2014–15"
+      },
+      {
+        "club": "LA Galaxy",
+        "goals": 5,
+        "from": "2015",
+        "to": "2016"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386962609",
+    "extraSources": [
+      {
+        "label": "«Лос-Анджелес Гэлакси» · 5 голов",
+        "url": "https://www.lagalaxy.com/news/steven-gerrard-depart-la-galaxy"
+      }
+    ],
+    "methodology": "Сумма пересчитана по клубным периодам. В сводной строке источника и в разбивке по клубам есть расхождение."
+  },
+  "paul-scholes": {
+    "teams": {
+      "Англия": 14
+    },
+    "clubs": [
+      {
+        "club": "Manchester United",
+        "goals": 155,
+        "from": "1994–95",
+        "to": "2012–13"
+      },
+      {
+        "club": "Royton Town",
+        "goals": 0,
+        "from": "2018–19",
+        "to": "2018–19"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386887766"
+  },
+  "ryan-giggs": {
+    "teams": {
+      "Уэльс": 12
+    },
+    "clubs": [
+      {
+        "club": "Manchester United",
+        "goals": 168,
+        "from": "1990–91",
+        "to": "2013–14"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386712798"
+  },
+  "david-beckham": {
+    "teams": {
+      "Англия": 17
+    },
+    "clubs": [
+      {
+        "club": "Manchester United",
+        "goals": 85,
+        "from": "1992–93",
+        "to": "2002–03"
+      },
+      {
+        "club": "Preston North End (loan)",
+        "goals": 2,
+        "from": "1994–95",
+        "to": "1994–95"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 20,
+        "from": "2003–04",
+        "to": "2006–07"
+      },
+      {
+        "club": "LA Galaxy",
+        "goals": 20,
+        "from": "2007",
+        "to": "2012"
+      },
+      {
+        "club": "AC Milan (loan)",
+        "goals": 2,
+        "from": "2008–09",
+        "to": "2009–10"
+      },
+      {
+        "club": "Paris Saint-Germain",
+        "goals": 0,
+        "from": "2012–13",
+        "to": "2012–13"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388339296"
+  },
+  "zinedine-zidane": {
+    "teams": {
+      "Франция": 31
+    },
+    "clubs": [
+      {
+        "club": "Cannes",
+        "goals": 6,
+        "from": "1988–89",
+        "to": "1991–92"
+      },
+      {
+        "club": "Bordeaux",
+        "goals": 39,
+        "from": "1992–93",
+        "to": "1995–96"
+      },
+      {
+        "club": "Juventus",
+        "goals": 31,
+        "from": "1996–97",
+        "to": "2000–01"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 49,
+        "from": "2001–02",
+        "to": "2005–06"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387754871"
+  },
+  "luis-figo": {
+    "teams": {
+      "Португалия": 32
+    },
+    "clubs": [
+      {
+        "club": "Sporting CP",
+        "goals": 23,
+        "from": "1989–90",
+        "to": "1994–95"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 45,
+        "from": "1995–96",
+        "to": "1999–2000"
+      },
+      {
+        "club": "Real Madrid",
+        "goals": 58,
+        "from": "2000–01",
+        "to": "2004–05"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 11,
+        "from": "2005–06",
+        "to": "2008–09"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1387065300"
+  },
+  "deco": {
+    "teams": {
+      "Португалия": 5
+    },
+    "clubs": [
+      {
+        "club": "Corinthians",
+        "goals": 0,
+        "from": "1996",
+        "to": "1996"
+      },
+      {
+        "club": "CSA",
+        "goals": 0,
+        "from": "1997",
+        "to": "1997"
+      },
+      {
+        "club": "Alverca (loan)",
+        "goals": 13,
+        "from": "1997–98",
+        "to": "1997–98"
+      },
+      {
+        "club": "Salgueiros",
+        "goals": 2,
+        "from": "1998–99",
+        "to": "1998–99"
+      },
+      {
+        "club": "Porto",
+        "goals": 48,
+        "from": "1998–99",
+        "to": "2003–04"
+      },
+      {
+        "club": "Barcelona",
+        "goals": 20,
+        "from": "2004–05",
+        "to": "2007–08"
+      },
+      {
+        "club": "Chelsea",
+        "goals": 6,
+        "from": "2008–09",
+        "to": "2009–10"
+      },
+      {
+        "club": "Fluminense",
+        "goals": 7,
+        "from": "2010",
+        "to": "2013"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386951906"
+  },
+  "andres-iniesta": {
+    "teams": {
+      "Испания": 13
+    },
+    "clubs": [
+      {
+        "club": "Barcelona",
+        "goals": 57,
+        "from": "2002–03",
+        "to": "2017–18"
+      },
+      {
+        "club": "Vissel Kobe",
+        "goals": 26,
+        "from": "2018",
+        "to": "2023"
+      },
+      {
+        "club": "Emirates",
+        "goals": 5,
+        "from": "2023–24",
+        "to": "2023–24"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388251554"
+  },
+  "xavi": {
+    "teams": {
+      "Испания": 13
+    },
+    "clubs": [
+      {
+        "club": "Barcelona",
+        "goals": 85,
+        "from": "1998–99",
+        "to": "2014–15"
+      },
+      {
+        "club": "Al Sadd",
+        "goals": 25,
+        "from": "2015–16",
+        "to": "2018–19"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1388032823"
+  },
+  "lothar-matthaus": {
+    "teams": {
+      "Германия": 23
+    },
+    "clubs": [
+      {
+        "club": "Borussia Mönchengladbach",
+        "goals": 51,
+        "from": "1979–80",
+        "to": "1983–84"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 69,
+        "from": "1984–85",
+        "to": "1987–88"
+      },
+      {
+        "club": "Inter Milan",
+        "goals": 53,
+        "from": "1988–89",
+        "to": "1991–92"
+      },
+      {
+        "club": "Bayern Munich",
+        "goals": 31,
+        "from": "1992–93",
+        "to": "1999–2000"
+      },
+      {
+        "club": "MetroStars",
+        "goals": 0,
+        "from": "2000",
+        "to": "2000"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1385920507"
+  },
+  "franz-beckenbauer": {
+    "teams": {
+      "Германия": 14
+    },
+    "clubs": [
+      {
+        "club": "Bayern Munich",
+        "goals": 75,
+        "from": "1963–64",
+        "to": "1976–77"
+      },
+      {
+        "club": "New York Cosmos",
+        "goals": 21,
+        "from": "1977",
+        "to": "1980"
+      },
+      {
+        "club": "Hamburger SV",
+        "goals": 0,
+        "from": "1980–81",
+        "to": "1981–82"
+      },
+      {
+        "club": "New York Cosmos",
+        "goals": 2,
+        "from": "1983",
+        "to": "1983"
+      }
+    ],
+    "asOf": "2026-11-28",
+    "revision": "1386788440"
+  }
+}

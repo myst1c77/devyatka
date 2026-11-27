@@ -1,0 +1,25 @@
+name: Review updated career goals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 6 * * 1"
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r scripts/requirements-scores.txt
+      - name: Compare current career tables with the published edition
+        run: python scripts/refresh_scores.py --output score-review.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scoring-review
+          path: score-review.json
+          if-no-files-found: error

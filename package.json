@@ -1,0 +1,32 @@
+{
+  "name": "devyatka-football-almanac",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "node scripts/compile-archive.mjs && next dev --webpack",
+    "build": "node scripts/compile-archive.mjs && next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "archive": "node scripts/compile-archive.mjs",
+    "check": "node scripts/check-edition.mjs"
+  },
+  "dependencies": {
+    "motion": "14.14.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "5.9.3"
+  },
+  "description": "Футбольный альманах с рейтингом бомбардиров и коллекцией 3D-фигурок",
+  "homepage": "https://myst1c77.github.io/devyatka/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/myst1c77/devyatka.git"
+  }
+}
